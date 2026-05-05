@@ -1,0 +1,15 @@
+package m0;
+
+import android.widget.ListView;
+
+/* JADX INFO: compiled from: ShowableListMenu.java */
+/* JADX INFO: loaded from: classes.dex */
+public interface e {
+    boolean a();
+
+    void dismiss();
+
+    ListView o();
+
+    void show();
+}

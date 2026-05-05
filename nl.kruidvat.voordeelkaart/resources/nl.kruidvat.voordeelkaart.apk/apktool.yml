@@ -1,0 +1,23 @@
+!!brut.androlib.meta.MetaInfo
+apkFileName: nl.kruidvat.voordeelkaart.apk
+compressionType: false
+doNotCompress:
+- arsc
+isFrameworkApk: false
+packageInfo:
+  forced-package-id: '0x7f'
+  renameManifestPackage: null
+sdkInfo:
+  minSdkVersion: '26'
+  targetSdkVersion: '34'
+sharedLibrary: false
+sparseResources: false
+unknownFiles: {}
+usesFramework:
+  ids:
+  - 1
+  tag: null
+version: 3.0.2
+versionInfo:
+  versionCode: '670039'
+  versionName: 6.7.0

@@ -1,0 +1,35 @@
+Manifest-Version: 1.0
+
+Name: AndroidManifest.xml
+SHA1-Digest: 0I8AaRg4vbAM6B6HstCi4BzZvKc=
+
+Name: lib/arm64-v8a/libMFEMakeupKit.so
+SHA1-Digest: CCRUjCRLPZ+n+uVXcuJPuJnuk7g=
+
+Name: lib/arm64-v8a/libakamaibmp.so
+SHA1-Digest: aAB2ClCIJ3jjg+EcGH+1WWkpEe4=
+
+Name: lib/arm64-v8a/libandroidx.graphics.path.so
+SHA1-Digest: 18F/y0SzCm7+idQ2qhAqvlLgCKY=
+
+Name: lib/arm64-v8a/libc++_shared.so
+SHA1-Digest: mOq8HfMIfNFxLcT30TyWfyGiEPw=
+
+Name: lib/arm64-v8a/libd124.so
+SHA1-Digest: duH9EFC3YAN0lEPoV4VpwUwXFI0=
+
+Name: lib/arm64-v8a/libdatastore_shared_counter.so
+SHA1-Digest: jGOCdbaxLoMCD+tQXe6UT6VNtKw=
+
+Name: lib/arm64-v8a/libimage_processing_util_jni.so
+SHA1-Digest: bIIePHOKKfd1uUs7XlQypD1BJuc=
+
+Name: lib/arm64-v8a/libsigner.so
+SHA1-Digest: ETASQyCw8R5YabZoYvaRfnxCmGU=
+
+Name: lib/arm64-v8a/libsurface_util_jni.so
+SHA1-Digest: VotmCwOEXmBVzTDzjE3i5ikzM8o=
+
+Name: stamp-cert-sha256
+SHA1-Digest: 5vTkm69vqAbusD/fho7oWwc7j+I=
+

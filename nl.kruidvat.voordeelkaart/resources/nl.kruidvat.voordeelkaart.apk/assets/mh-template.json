@@ -1,0 +1,37 @@
+{
+  "backgroundColor": "#fffbb9",
+  "gandalfPages": [
+    {
+      "pageId": "page_823217273",
+      "activeColor": "#ff0000",
+      "inactiveColor": "#6b6666",
+      "name": "homepage",
+      "title": "Homepage",
+      "schedule": false,
+      "urlLink": "https://elab20mobile.blob.core.windows.net/sd-mobile-s1/gandalf/sd/s1/homepage/gandalf-homepage-sd-s1-en_GB.json"
+    },
+    {
+      "pageId": "page_201556629",
+      "activeColor": "#6200f5",
+      "inactiveColor": "#666666",
+      "name": "wincompetition",
+      "title": "Win",
+      "schedule": false,
+      "urlLink": "https://elab20mobile.blob.core.windows.net/sd-mobile-s1/gandalf/sd/s1/homepage/gandalf-wincompetition-sd-s1-en_GB.json"
+    },
+    {
+      "pageId": "page_24871307",
+      "name": "vip_rewards",
+      "title": "Vip Rewards",
+      "schedule": false,
+      "urlLink": "https://elab20mobile.blob.core.windows.net/sd-mobile-s1/gandalf/sd/s1/homepage/gandalf-vip_rewards-sd-s1-en_GB.json"
+    },
+    {
+      "pageId": "page_333015058",
+      "name": "shop",
+      "title": "Shop",
+      "schedule": false,
+      "urlLink": "https://elab20mobile.blob.core.windows.net/sd-mobile-s1/gandalf/sd/s1/homepage/gandalf-shop-sd-s1-en_GB.json"
+    }
+  ]
+}

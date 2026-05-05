@@ -1,0 +1,36 @@
+{
+  "id": "formOvoEditExpectedChild",
+  "steps": [
+	{
+	  "fields": [
+		{
+		  "constraints": [
+			{
+			  "errorMessage": "Controleer je geboortedatum",
+			  "parameters": {},
+			  "type": "required"
+			},
+			{
+			  "errorMessage": "Uitgerekende datum mag niet langer dan 8 maanden in de toekomst zijn.",
+			  "parameters": {
+				  "max": 8
+			  },
+			  "type": "ovoFutureDate"
+			}
+		  ],
+		  "dtoFields": ["dateOfBirth"],
+		  "label": "Geboortedatum",
+		  "name": "dateOfBirth",
+		  "placeholder": "DD-MM-YYYY",
+		  "readOnly": false,
+		  "title": "De uitgerekende datum/ geboortedag van je kindje:",
+		  "tooltip": "&lt;strong&gt;Waarom willen jullie mijn geboortedatum weten?&lt;/strong&gt;&lt;p&gt;We gebruiken je geboortedatum om je leeftijd te controleren. Soms is dit wettelijk nodig. In sommige gevallen gebruiken we je geboortedatum om je aanbiedingen en nieuws passend bij je leeftijd aan te bieden.&lt;/p&gt;",
+		  "type": "DATE"
+		}
+	  ],
+	  "popUp": false,
+	  "prefilled": false,
+	  "title": "Datum wijzigen"
+	}
+  ]
+}

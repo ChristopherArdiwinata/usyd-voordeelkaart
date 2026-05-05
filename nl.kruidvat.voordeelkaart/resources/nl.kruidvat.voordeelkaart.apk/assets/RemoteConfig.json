@@ -1,0 +1,812 @@
+{
+  "config": {
+    "AdobeMarketingHost": "https://campaign.kruidvat.be",
+    "shoppingURL": "https://www.kruidvat.nl",
+    "OrdersUrl": "https://www.kruidvat.nl/my-account/orders",
+    "OneTrustCDNLocation": "cdn.cookielaw.org",
+    "MaxHomePromoBannersBlockSize": 3,
+    "ShowWebViewShopping": false,
+    "S1_ImpressumUrl": "https://api.cmb8j9fjhz-emea2aswa1-s1-public.model-t.cc.commerce.ondemand.com/Impressum",
+    "HasYoungProgram": true,
+    "NavigationUrlPath": {
+      "nl": {
+        "EXTRA_KORTING": "extrakorting-native",
+        "BABY_CLUB": "babyvoordeel"
+      }
+    },
+    "D1_ImpressumUrl": "https://api.cmb8j9fjhz-emea2aswa1-d1-public.model-t.cc.commerce.ondemand.com/Impressum",
+    "ShowBarcode": true,
+    "D1_AppRegisterUrl": "https://api.cmb8j9fjhz-emea2aswa1-d1-public.model-t.cc.commerce.ondemand.com/register",
+    "S2_CartUrl": "https://api.cmb8j9fjhz-emea2aswa1-s2-public.model-t.cc.commerce.ondemand.com/cart",
+    "RemoveVoucherExpirationDate": true,
+    "ShowMyOrders": false,
+    "MaxBundleSizeKB": 300,
+    "MedicalInformationCertificationsComponentId": "MedicalInformationForPharmacyProductTabComponent-spa",
+    "S2_GandalfAccountUrl": {
+      "nl": "https://elab20mobile.blob.core.windows.net/kv-mobile-s1/gandalf/kvn/s1/homepage/gandalf-account-kvn-s1-nl.json"
+    },
+    "S2_ConfigurationURL": "https://elab20mobile.blob.core.windows.net/kv-mobile-s1/nl/android/config-{config-version-name}.json",
+    "LoyaltyProgramUrl": "https://www.kruidvat.nl/jouwkorting",
+    "CustomerServiceForgottenEmail": "https://service.kruidvat.nl/jouw-voordeelkaart-account/a/ik-ben-mijn-e-mailadres-vergeten-hoe-kom-ik-hier-achter",
+    "S1_PaymentReturnUrls": [
+      "https://api.cmb8j9fjhz-emea2aswa1-s1-public.model-t.cc.commerce.ondemand.com/checkout/payment"
+    ],
+    "D1_OneTrustAppIdSecret": "#uKPlUMhc/Z3GPa9eEMUZ+3yu484ruD0ngOjhSyR+DvY4KXYmOYQH8gbXqOnmFiHs#",
+    "AllowBarcodeScan": true,
+    "ShowReviews": false,
+    "IsStockLevelFake": false,
+    "S1_AppRegisterUrl": "https://api.cmb8j9fjhz-emea2aswa1-s1-public.model-t.cc.commerce.ondemand.com/register",
+    "S2_GandalfHomePageUrl": {
+      "nl": "https://elab20mobile.blob.core.windows.net/kv-mobile-s1/gandalf/kvn/s1/homepage/gandalf-homepage-kvn-s1-nl.json"
+    },
+    "S1_GandalfAccountUrl": {
+      "nl": "https://elab20mobile.blob.core.windows.net/kv-mobile-s1/gandalf/kvn/s1/homepage/gandalf-account-kvn-s1-nl.json"
+    },
+    "S1_GandalfCommunicationMessagesUrl": {
+      "nl": "https://elab20mobile.blob.core.windows.net/kv-mobile-s1/gandalf/kvn/s1/communications/gandalf-messages-kvn-s1-nl.json"
+    },
+    "S1_GandalfMultipleHomePages": {
+      "nl": "https://elab20mobile.blob.core.windows.net/kv-mobile-s1/gandalf/kvn/s1/pages/gandalf-multiplehomepages-kvn-s1-nl.json"
+    },
+    "BannedCategories": [],
+    "OrderConfirmationInterceptPath": "/checkout/orderConfirmation",
+    "ShoppingNavigationControlsDisableURLs": [
+      "/checkout/multi/payment-method/choose",
+      "/checkout/multi/payment",
+      "/checkout/orderConfirmation/"
+    ],
+    "AdobeApiKey": "#Gt3LdP5ipcd7qbJ6fxInjlFO5+GCtR9LVu3uG+S9XBx5vnzGgGOBVVhuncNQomQ/\n",
+    "PriceFormatValueCountry": "DE",
+    "D1_NavigationURL": {
+      "nl": "https://elab20mobile.blob.core.windows.net/kv-mobile-s1/navigation/asw2-navigation_kvn-s1_nl_2.1.json"
+    },
+    "S2_PaymentReturnUrls": [
+      "https://api.cmb8j9fjhz-emea2aswa1-s2-public.model-t.cc.commerce.ondemand.com/checkout/payment"
+    ],
+    "GenericGandalfPageUrl": {
+      "nl": "https://app.kruidvat.nl/kv-mobile-p1/gandalf/kvn/p1/homepage/gandalf-{pageId}-kvn-p1-nl.json"
+    },
+    "S1_GenericGandalfPageUrl": {
+      "nl": "https://elab20mobile.blob.core.windows.net/kv-mobile-s1/gandalf/kvn/s1/homepage/gandalf-{pageId}-kvn-s1-nl.json"
+    },
+    "S2_GenericGandalfPageUrl": {
+      "nl": "https://elab20mobile.blob.core.windows.net/kv-mobile-s2/gandalf/kvn/s2/homepage/gandalf-{pageId}-kvn-s2-nl.json"
+    },
+    "D1_GenericGandalfPageUrl": {
+      "nl": "https://elab20mobile.blob.core.windows.net/kv-mobile-d1/gandalf/kvn/d1/homepage/gandalf-{pageId}-kvn-d1-nl.json"
+    },
+    "AdobeTrackingHost": "https://t.mail.kruidvat.nl",
+    "StoreFeatures": [
+      {
+        "storeFeatureCode": "01",
+        "storeFeatureName": "[R.string.config_store_institut]"
+      },
+      {
+        "storeFeatureCode": "02",
+        "storeFeatureName": "[R.string.config_store_bconseils]"
+      },
+      {
+        "storeFeatureCode": "03",
+        "storeFeatureName": "[R.string.config_store_parapharmacie]"
+      },
+      {
+        "storeFeatureCode": "04",
+        "storeFeatureName": "[R.string.config_store_magasin]"
+      },
+      {
+        "storeFeatureCode": "05",
+        "storeFeatureName": "[R.string.config_store_rdv]"
+      },
+      {
+        "storeFeatureCode": "06",
+        "storeFeatureName": "[R.string.config_store_bongles]"
+      },
+      {
+        "storeFeatureCode": "07",
+        "storeFeatureName": "[R.string.config_store_bcheveux]"
+      },
+      {
+        "storeFeatureCode": "08",
+        "storeFeatureName": "[R.string.config_store_bsourcils]"
+      }
+    ],
+    "PowerReviewsMerchant": {
+      "nl": 2030348321
+    },
+    "S2_ImpressumUrl": "https://api.cmb8j9fjhz-emea2aswa1-s2-public.model-t.cc.commerce.ondemand.com/Impressum",
+    "IsActiveShowLoginPwd": true,
+    "CriteoDefaultProductRenderPositions": {
+      "nl": "2,4|12,14|+,+"
+    },
+    "VersionConfigurationURL": "https://app.kruidvat.nl/kv-mobile-p1/nl/android/version_checker.json",
+    "CartUrl": "https://www.kruidvat.nl/cart",
+    "OneTrustEnabled": true,
+    "PromoTaxonomyPath": {
+      "nl": "aanbiedingen"
+    },
+    "S1_NavigationURL": {
+      "nl": "https://elab20mobile.blob.core.windows.net/kv-mobile-s1/navigation/asw2-navigation_kvn-s1_nl_2.1.json"
+    },
+    "Underage": 16,
+    "ShouldEnabledPDPSponsoredProducts": true,
+    "S2_OneTrustAppIdSecret": "#uKPlUMhc/Z3GPa9eEMUZ+3yu484ruD0ngOjhSyR+DvY4KXYmOYQH8gbXqOnmFiHs#",
+    "ImpressumUrl": "https://www.kruidvat.nl/algemenevoorwaarden",
+    "LegalInfoURLPath": "/disclaimer",
+    "ConfigurationURL": "https://app.kruidvat.nl/kv-mobile-p1/nl/android/config-{config-version-name}.json",
+    "ShowVoucher": true,
+    "D1_AdobeApiKey": "#IS/EGSlpdIRAm8gpABkOyrB6yWcODZHaP4Tpy/BONOU4Tz5EVTt9y1HWpO5Hz4yX\n",
+    "S1_ShouldUseNativeCategories": true,
+    "S1_PrivacyPolicyURL": "https://api.cmb8j9fjhz-emea2aswa1-s1-public.model-t.cc.commerce.ondemand.com/privacybeleid",
+    "S1_DailyDealsURL": {
+      "nl": "https://api.cmb8j9fjhz-emea2aswa1-s1-public.model-t.cc.commerce.ondemand.com/mijnkruidvat"
+    },
+    "BaseSiteId": "kvn-spa",
+    "ShowVoucherWidget": true,
+    "DefaultCategoryFacet": "allCategories",
+    "D1_LoyaltyProgramUrl": "https://api.cmb8j9fjhz-emea2aswa1-d1-public.model-t.cc.commerce.ondemand.com/jouwkorting",
+    "ShouldDisplayHomepageSearchBar": true,
+    "BaseUrlImages": "https://media.kruidvat.nl/",
+    "DefaultLatitude": 52.37,
+    "D1_BaseUrl": "https://api.cmb8j9fjhz-emea2aswa1-d1-public.model-t.cc.commerce.ondemand.com",
+    "RunningGuyButtonUrl": {
+      "nl": "https://www.kruidvat.nl/gratisproducten"
+    },
+    "S2_DailyDealsURL": {
+      "nl": "https://api.cmb8j9fjhz-emea2aswa1-s2-public.model-t.cc.commerce.ondemand.com/mijnkruidvat"
+    },
+    "MedicalGuideChatUrl": "https://themedguidecompany-kruidvat.netlify.app/medicine/",
+    "S2_OrdersUrl": "https://api.cmb8j9fjhz-emea2aswa1-s2-public.model-t.cc.commerce.ondemand.com/my-account/orders",
+    "S1_ConfigurationURL": "https://elab20mobile.blob.core.windows.net/kv-mobile-s1/nl/android/config-{config-version-name}.json",
+    "MustBeLoggedIn": true,
+    "D1_ShouldUseNativeCategories": true,
+    "D1_ApiBaseUrl": "https://api.cmb8j9fjhz-emea2aswa1-d1-public.model-t.cc.commerce.ondemand.com/",
+    "ShoppingUrl": "https://www.kruidvat.nl",
+    "NotificationsChannels": {
+      "folder": {
+        "name": {
+          "nl": "Folders"
+        },
+        "description": {
+          "nl": ""
+        }
+      },
+      "event": {
+        "name": {
+          "nl": "Events"
+        },
+        "description": {
+          "nl": ""
+        }
+      }
+    },
+    "CriteoDefaultPartnerId": {
+      "nl": "104770"
+    },
+    "S1_OrdersUrl": "https://api.cmb8j9fjhz-emea2aswa1-s1-public.model-t.cc.commerce.ondemand.com/my-account/orders",
+    "CatalogVersionId": "Online",
+    "ShowPostcodeAssociateCard": true,
+    "PowerReviewsApiKey": {
+      "nl": "#Q/9QzxHg2JSNOBQECR1/HSxcbS94HCVq3KF/a04l53CJcnU+JvlH3dLKNlR21EQ9#"
+    },
+    "PrivacyPolicyURLPath": "/privacybeleid",
+    "D1_GandalfHomePageUrl": {
+      "nl": "https://elab20mobile.blob.core.windows.net/kv-mobile-s1/gandalf/kvn/s1/homepage/gandalf-homepage-kvn-s1-nl.json"
+    },
+    "GandalfFoldersUrl": {
+      "nl": "https://app.kruidvat.nl/kv-mobile-p1/gandalf/kvn/p1/homepage/gandalf-folders-kvn-p1-nl.json"
+    },
+    "S1_CartUrl": "https://api.cmb8j9fjhz-emea2aswa1-s1-public.model-t.cc.commerce.ondemand.com/cart",
+    "D1_DailyDealsURL": {
+      "nl": "https://api.cmb8j9fjhz-emea2aswa1-d1-public.model-t.cc.commerce.ondemand.com/mijnkruidvat"
+    },
+    "S1_OneTrustAppIdSecret": "#uKPlUMhc/Z3GPa9eEMUZ+3yu484ruD0ngOjhSyR+DvY4KXYmOYQH8gbXqOnmFiHs#",
+    "D1_PrivacyPolicyURL": "https://api.cmb8j9fjhz-emea2aswa1-d1-public.model-t.cc.commerce.ondemand.com/privacybeleid",
+    "ShowMapFilters": false,
+    "CustomerServiceNumber": "+310318798007",
+    "S2_PrivacyPolicyURL": "https://api.cmb8j9fjhz-emea2aswa1-s2-public.model-t.cc.commerce.ondemand.com/privacybeleid",
+    "D1_OrdersUrl": "https://api.cmb8j9fjhz-emea2aswa1-d1-public.model-t.cc.commerce.ondemand.com/my-account/orders",
+    "S2_AdobeApiKey": "#IS/EGSlpdIRAm8gpABkOyrB6yWcODZHaP4Tpy/BONOU4Tz5EVTt9y1HWpO5Hz4yX\n",
+    "S1_AppHomeUrl": "https://api.cmb8j9fjhz-emea2aswa1-s1-public.model-t.cc.commerce.ondemand.com/apphome",
+    "S1_PowerReviewsApiKey": {
+      "nl": "#UbxO6+bb7rsyLDOsmwQhOCimNQIITJZrMwfTKpG+MRC+agsdVw3s4c3wCGhmFjNy#"
+    },
+    "ShowNewSignupTitle": true,
+    "CheckBundleSize": true,
+    "S2_OrderConfirmationURL": "https://api.cmb8j9fjhz-emea2aswa1-s2-public.model-t.cc.commerce.ondemand.com/checkout/orderConfirmation/",
+    "TaxonomyFreeShippingTextBanner": "cmsitem_00911019",
+    "EnableBarcodeScanner": true,
+    "AddToCartUrl": "/addtocart",
+    "CatalogId": "EC_NLD_kvn",
+    "D1_ShoppingUrl": "https://api.cmb8j9fjhz-emea2aswa1-d1-public.model-t.cc.commerce.ondemand.com",
+    "DeleteAccountParameters": {
+      "collection": "email_sender",
+      "documentPrefix": "send_email_",
+      "templateName": "account_deletion_nl-NL",
+      "emailTo": "vragen@klantenservice.kruidvat.nl"
+    },
+    "DefaultCountryIso": "NL",
+    "ApiBaseUrl": "https://app.kruidvat.nl/",
+    "GandalfHomePageUrl": {
+      "nl": "https://app.kruidvat.nl/kv-mobile-p1/gandalf/kvn/p1/homepage/gandalf-homepage-kvn-p1-nl.json"
+    },
+    "S2_LoyaltyCardURL": "https://api.cmb8j9fjhz-emea2aswa1-s2-public.model-t.cc.commerce.ondemand.com/my-account/loyaltycard",
+    "RegistrationAgeAlert": 16,
+    "S2_ShoppingListUrl": "https://api.cmb8j9fjhz-emea2aswa1-s2-public.model-t.cc.commerce.ondemand.com/my-account/shoppinglist",
+    "LoyaltyCardURL": "https://www.kruidvat.nl/my-account/loyaltycard",
+    "ShouldEnableCriteoNoLog": {
+      "nl": false
+    },
+    "DisableCreateUserIfNotExist": true,
+    "MobileView": "",
+    "OneTrustAppIdSecret": "#uKPlUMhc/Z3GPa9eEMUZ+3yu484ruD0ngOjhSyR+DvZS97nXRSeEu0XCY4EPL6Hp#",
+    "D1_ClientSecret": "#BqqoLp685irzaMq7ih9njA==\n",
+    "S2_ApiBaseUrl": "https://api.cmb8j9fjhz-emea2aswa1-s2-public.model-t.cc.commerce.ondemand.com/",
+    "ChangePasswordUrl": "https://www.kruidvat.nl/login/pw/change",
+    "S1_ChangePasswordUrl": "https://api.cmb8j9fjhz-emea2aswa1-s1-public.model-t.cc.commerce.ondemand.com/login/pw/change",
+    "S2_ChangePasswordUrl": "https://api.cmb8j9fjhz-emea2aswa1-s2-public.model-t.cc.commerce.ondemand.com/login/pw/change",
+    "D1_ChangePasswordUrl": "https://api.cmb8j9fjhz-emea2aswa1-d1-public.model-t.cc.commerce.ondemand.com/login/pw/change",
+    "DigitalSavingsUrlRegex": {
+      "nl": "https?:\\/\\/[^\\/]+(?:\\/[^\\/]+)*\\/digitaalsparen\\/?$"
+    },
+    "ShowPDP": true,
+    "HomeLastOrderAvailableStatuses": "CANCELLED,CANCELLING,COMPLETED,CREATED,FRAUD_CHECKED,IN_PROGRESS,ON_VALIDATION,ORDER_PLACED_NOTIFICATION_SENT,ORDER_SPLIT,PAYMENT_AMOUNT_NOT_RESERVED,PAYMENT_AMOUNT_RESERVED,PAYMENT_AUTHORIZED,PAYMENT_BLACKLISTED,PAYMENT_CAPTURED,PAYMENT_NOT_AUTHORIZED,PAYMENT_NOT_CAPTURED,PAYMENT_NOT_VOIDED,PARTIALLY_CANCELLED,PROCESSING_ERROR,SHIPPED,SUSPENDED,TAX_NOT_COMMITTED,TAX_NOT_REQUOTED,TAX_NOT_VOIDED,WAIT_FRAUD_MANUAL_CHECK,CREATED_AND_APPROVED,CHECKED_INVALID,ON_HOLD_CLINICAL_APPROVAL,AWAITS_CAPTURE_DECISION,CHECKED_VALID,PAID_AND_SHIPPED,READY,REPLACED",
+    "S1_VersionConfigurationURL": "https://elab20mobile.blob.core.windows.net/kv-mobile-s1/nl/android/version_checker-s1.json",
+    "CardNumberRegex": "^([0-9]{13}|[0-9]{8})$",
+    "OneTrustLanguageCode": {
+      "nl": "NL"
+    },
+    "ProductsSortingKeys": [
+      {
+        "sortingKey": "bestBiz",
+        "sortingLabel": "[R.string.bestBiz]"
+      },
+      {
+        "sortingKey": "name-asc",
+        "sortingLabel": "[R.string.nameAsc]"
+      },
+      {
+        "sortingKey": "name-desc",
+        "sortingLabel": "[R.string.nameDesc]"
+      },
+      {
+        "sortingKey": "price-asc",
+        "sortingLabel": "[R.string.priceAsc]"
+      },
+      {
+        "sortingKey": "price-desc",
+        "sortingLabel": "[R.string.priceDesc]"
+      },
+      {
+        "sortingKey": "relevance",
+        "sortingLabel": "[R.string.relevance]"
+      }
+    ],
+    "S2_LoyaltyProgramUrl": "https://api.cmb8j9fjhz-emea2aswa1-s2-public.model-t.cc.commerce.ondemand.com/jouwkorting",
+    "ShowAlertLoginPopUp": true,
+    "S1_LoyaltyCardURL": "https://api.cmb8j9fjhz-emea2aswa1-s1-public.model-t.cc.commerce.ondemand.com/my-account/loyaltycard",
+    "D1_PaymentReturnUrls": [
+      "https://api.cmb8j9fjhz-emea2aswa1-d1-public.model-t.cc.commerce.ondemand.com/checkout/payment"
+    ],
+    "TermsAndConditionsURLPath": "/algemenevoorwaarden",
+    "ShouldDisplayBackInStockPushNotificationSwitch": false,
+    "OpenHttpExternal": true,
+    "PointsPerPound": 20,
+    "DailyDealsURL": {
+      "nl": "https://www.kruidvat.nl/mijnkruidvat"
+    },
+    "OAuthBaseURL": "https://app.kruidvat.nl/rest/oauth/",
+    "S1_LoyaltyProgramUrl": "https://api.cmb8j9fjhz-emea2aswa1-s1-public.model-t.cc.commerce.ondemand.com/jouwkorting",
+    "PaymentReturnUrls": [
+      "https://www.kruidvat.nl/checkout/payment"
+    ],
+    "CriteoEnabled": {
+      "nl": true
+    },
+    "S1_GandalfBaseUrl": "https://elab20mobile.blob.core.windows.net/kv-mobile-s1/gandalf/kvn/s1/",
+    "ShowWishList": false,
+    "D1_GandalfBaseUrl": "https://elab20mobile.blob.core.windows.net/kv-mobile-s1/gandalf/kvn/s1/",
+    "ShowPrivacyNotificationEmail": true,
+    "D1_ShoppingListUrl": "https://api.cmb8j9fjhz-emea2aswa1-d1-public.model-t.cc.commerce.ondemand.com/my-account/shoppinglist",
+    "S1_ClientSecret": "#BqqoLp685irzaMq7ih9njA==\n",
+    "D1_PowerReviewsApiKey": {
+      "nl": "#UbxO6+bb7rsyLDOsmwQhOCimNQIITJZrMwfTKpG+MRC+agsdVw3s4c3wCGhmFjNy#"
+    },
+    "S1_ClientIdKey": "#QvBQm5yfRWIno7cwVVgK7A==\n",
+    "S2_ClientIdKey": "#QvBQm5yfRWIno7cwVVgK7A==\n",
+    "S1_GandalfHomePageUrl": {
+      "nl": "https://elab20mobile.blob.core.windows.net/kv-mobile-s1/gandalf/kvn/s1/homepage/gandalf-homepage-kvn-s1-nl.json"
+    },
+    "Disclaimer": [],
+    "D1_LoyaltyCardURL": "https://api.cmb8j9fjhz-emea2aswa1-d1-public.model-t.cc.commerce.ondemand.com/my-account/loyaltycard",
+    "ShowModiFaceInPDP": true,
+    "S1_PowerReviewsMerchant": {
+      "nl": 638427810
+    },
+    "D1_WebViewBaseURL": "https://api.cmb8j9fjhz-emea2aswa1-d1-public.model-t.cc.commerce.ondemand.com",
+    "D1_BaseUrlImages": "https://api.cmb8j9fjhz-emea2aswa1-d1-public.model-t.cc.commerce.ondemand.com/",
+    "S1_HomeUrl": "https://api.cmb8j9fjhz-emea2aswa1-s1-public.model-t.cc.commerce.ondemand.com/apphome",
+    "S2_PowerReviewsApiKey": {
+      "nl": "#UbxO6+bb7rsyLDOsmwQhOCimNQIITJZrMwfTKpG+MRC+agsdVw3s4c3wCGhmFjNy#"
+    },
+    "TaxonomyDefaultTab": "dezeweek",
+    "GandalfAccountUrl": {
+      "nl": "https://app.kruidvat.nl/kv-mobile-p1/gandalf/kvn/p1/homepage/gandalf-account-kvn-p1-nl.json"
+    },
+    "GandalfCommunicationMessagesUrl": {
+      "nl": "https://app.kruidvat.nl/kv-mobile-p1/gandalf/kvn/p1/communications/gandalf-messages-kvn-p1-nl.json"
+    },
+    "GandalfMultipleHomePages": {
+      "nl": "https://app.kruidvat.nl/kv-mobile-p1/gandalf/kvn/p1/pages/gandalf-multiplehomepages-kvn-p1-nl.json"
+    },
+    "S1_WebViewBaseURL": "https://api.cmb8j9fjhz-emea2aswa1-s1-public.model-t.cc.commerce.ondemand.com",
+    "PrivacyPolicyURL": "https://www.kruidvat.nl/privacybeleid",
+    "S2_PowerReviewsMerchant": {
+      "nl": 638427810
+    },
+    "URLBlackList": [
+      "www.kruidvat.be",
+      "kvb.cmb8j9fjhz-emea2aswa1",
+      "/privacybeleid",
+      "/politiquedeconfidentialite",
+      "/algemenevoorwaarden",
+      "/algemene-voorwaarden",
+      "/disclaimer",
+      "/pop-up/guestCheckout",
+      "/pop-up/termsMkt",
+      "/nieuwsbrief",
+      "/service-photos",
+      "/fotoservice",
+      "foto.kruidvat",
+      "db.cbg-meb.nl",
+      "blumill.shop",
+      "facebook.com",
+      "instagram.com",
+      "twitter.com",
+      "x.com",
+      "wa.me",
+      "whatsapp.com",
+      "youtube.com",
+      "www.worldofdinos.nl",
+      "www.worldofdinos.be",
+      "www.zelfzorg.nl",
+      "www.pharmaxpert.be",
+      "voorwaarden-review"
+    ],
+    "ShoppingListUrl": "https://www.kruidvat.nl/my-account/shoppinglist",
+    "PLPFilterMenuFacetCodesToNavigate": [
+      "categoryFacet",
+      "masterBrandName",
+      "categoryCodeLevel2"
+    ],
+    "GandalfBaseUrl": "https://app.kruidvat.nl/kv-mobile-p1/gandalf/kvn/p1/",
+    "D1_CartUrl": "https://api.cmb8j9fjhz-emea2aswa1-d1-public.model-t.cc.commerce.ondemand.com/cart",
+    "CriteoSponsoredGridAdPosition": {
+      "nl": "criteo.sponsored.ad.grid.position.nl_NL"
+    },
+    "CriteoFiltersEnableHybrisKey": {
+      "nl": "criteo.filtering.enabled"
+    },
+    "CriteoShowPDPCarousel": true,
+    "D1_PowerReviewsMerchant": {
+      "nl": 638427810
+    },
+    "D1_VersionConfigurationURL": "https://elab20mobile.blob.core.windows.net/kv-mobile-s1/nl/android/version_checker-s1.json",
+    "S2_GandalfFoldersUrl": {
+      "nl": "https://elab20mobile.blob.core.windows.net/kv-mobile-s1/gandalf/kvn/s1/homepage/gandalf-folders-kvn-s1-nl.json"
+    },
+    "D1_ConfigurationURL": "https://elab20mobile.blob.core.windows.net/kv-mobile-s1/nl/android/config-{config-version-name}.json",
+    "PaymentSupportedMethods": [
+      "kvnAdyenIdeal",
+      "kvnAdyenCard",
+      "giftcard"
+    ],
+    "S1_BaseUrl": "https://api.cmb8j9fjhz-emea2aswa1-s1-public.model-t.cc.commerce.ondemand.com",
+    "ApiVersion": "api/v2",
+    "D1_LegalInfoUrl": "https://api.cmb8j9fjhz-emea2aswa1-d1-public.model-t.cc.commerce.ondemand.com/disclaimer",
+    "DefaultLongitude": 4.89,
+    "PointsLimit": 150,
+    "PLPSubCategoriesFacetCode": "categoryCodeLevel2",
+    "S2_GandalfBaseUrl": "https://elab20mobile.blob.core.windows.net/kv-mobile-s1/gandalf/kvn/s1/",
+    "RootCatalogCategoryId": "navRoot",
+    "S2_ShouldUseNativeCategories": true,
+    "LoginInterceptPath": [
+      "login"
+    ],
+    "S2_NavigationURL": {
+      "nl": "https://elab20mobile.blob.core.windows.net/kv-mobile-s1/navigation/asw2-navigation_kvn-s1_nl_2.1.json"
+    },
+    "WhiteListWebViewBaseURLs": [
+      "https://digital.kruidvat.nl",
+      "https://folder.kruidvat.nl",
+      "https://service.kruidvat.nl",
+      "https://speelgoedfolder.kruidvat.nl",
+      "https://foto.kruidvat.nl"
+    ],
+    "S2_ShoppingUrl": "https://api.cmb8j9fjhz-emea2aswa1-s2-public.model-t.cc.commerce.ondemand.com",
+    "S1_ShoppingUrl": "https://api.cmb8j9fjhz-emea2aswa1-s1-public.model-t.cc.commerce.ondemand.com",
+    "socialConfig": {
+      "facebook": {
+        "url": "https://www.kruidvat.nl",
+        "UIid": "facebookSocial"
+      },
+      "twitter": {
+        "UIid": "twitterSocial"
+      },
+      "instagram": {
+        "url": "https://www.kruidvat.nl",
+        "UIid": "instagramSocial"
+      },
+      "youtube": {
+        "UIid": "youtubeSocial"
+      },
+      "mlife": {
+        "url": "https://www.kruidvat.nl",
+        "UIid": "mlifeSocial"
+      }
+    },
+    "IsRegInPOST": true,
+    "S2_AppRegisterUrl": "https://api.cmb8j9fjhz-emea2aswa1-s2-public.model-t.cc.commerce.ondemand.com/register",
+    "S1_ApiBaseUrl": "https://api.cmb8j9fjhz-emea2aswa1-s1-public.model-t.cc.commerce.ondemand.com/",
+    "PaymentProvidersDomains": [
+      "acaptureservices.com",
+      "api.ideal.ing.nl",
+      "bankieren.ideal.ing.nl",
+      "betalen.rabobank.nl",
+      "connect.acehubpaymentservices.com",
+      "diensten.asnbank.nl",
+      "diensten.regiobank.nl",
+      "diensten.snsbank.nl",
+      "ideal.bunq.nl",
+      "ideal.handelsbanken.nl",
+      "ideal.ing.nl",
+      "ideal.knab.nl",
+      "ideal.revolut.com",
+      "ideal.triodos.nl",
+      "ideal.vanlanschot.com",
+      "login.ideal.vanlanschot.com",
+      "oba.revolut.com",
+      "oppwa.com",
+      "test.oppwa.com",
+      "stagconnect.acehubpaymentservices.com",
+      "test.acaptureservices.com",
+      "test.ppipe.net",
+      "www.asnbank.nl",
+      "www.abnamro.nl"
+    ],
+    "LegalInfoUrl": "https://www.kruidvat.nl/disclaimer",
+    "AppRegisterUrl": "https://www.kruidvat.nl/register",
+    "CriteoBaseUrl": "https://d.criteo.com/",
+    "D1_HomeUrl": "https://api.cmb8j9fjhz-emea2aswa1-d1-public.model-t.cc.commerce.ondemand.com/apphome",
+    "BrandCategoryCode": "Brand",
+    "S2_BaseUrl": "https://api.cmb8j9fjhz-emea2aswa1-s2-public.model-t.cc.commerce.ondemand.com",
+    "TaxonomyBottomTextBanner": "promoTileListerPage-seoTextBottomComponent",
+    "D1_GandalfFoldersUrl": {
+      "nl": "https://elab20mobile.blob.core.windows.net/kv-mobile-s1/gandalf/kvn/s1/homepage/gandalf-folders-kvn-s1-nl.json"
+    },
+    "OneTrustSDKIds": {
+      "firebase": "cfcdf60a-42b3-428c-bd89-69b7d2c23bcd",
+      "criteo": "01900c1a-8e9a-7698-b3de-108a79be10ae",
+      "firebase-perf": "b7174252-98a4-407f-be27-e1939e0a6942",
+      "adjust": "0192053c-e9b9-745b-baf1-90813644ba33"
+    },
+    "HomeUrl": "https://www.kruidvat.nl/",
+    "LoadGhostHomePage": false,
+    "S2_AppHomeUrl": "https://api.cmb8j9fjhz-emea2aswa1-s2-public.model-t.cc.commerce.ondemand.com/apphome",
+    "WebViewBaseURL": "https://www.kruidvat.nl",
+    "ZipCodeRegex": "^[0-9]{4}$",
+    "PagerAspectRatio": 1.345,
+    "ShouldUseNativeCategories": true,
+    "S2_WebViewBaseURL": "https://api.cmb8j9fjhz-emea2aswa1-s2-public.model-t.cc.commerce.ondemand.com",
+    "S1_AdobeApiKey": "#IS/EGSlpdIRAm8gpABkOyrB6yWcODZHaP4Tpy/BONOU4Tz5EVTt9y1HWpO5Hz4yX\n",
+    "PromotionWarningExpirationDate": 864000,
+    "CriteoPartnerIdKeys": {
+      "nl": "criteo.partner.id.nl_NL"
+    },
+    "S2_LegalInfoUrl": "https://api.cmb8j9fjhz-emea2aswa1-s2-public.model-t.cc.commerce.ondemand.com/disclaimer",
+    "AppHomeUrl": "https://www.kruidvat.nl/apphome",
+    "S1_LegalInfoUrl": "https://api.cmb8j9fjhz-emea2aswa1-s1-public.model-t.cc.commerce.ondemand.com/disclaimer",
+    "S1_ShoppingListUrl": "https://api.cmb8j9fjhz-emea2aswa1-s1-public.model-t.cc.commerce.ondemand.com/my-account/shoppinglist",
+    "D1_OrderConfirmationURL": "https://api.cmb8j9fjhz-emea2aswa1-d1-public.model-t.cc.commerce.ondemand.com/checkout/orderConfirmation/",
+    "HomePageCacheExpirationMs": 600000,
+    "D1_AppHomeUrl": "https://api.cmb8j9fjhz-emea2aswa1-d1-public.model-t.cc.commerce.ondemand.com/apphome",
+    "S2_VersionConfigurationURL": "https://elab20mobile.blob.core.windows.net/kv-mobile-s1/nl/android/version_checker-s1.json",
+    "ShouldEnableMaxHomePromoBannersBlockSize": false,
+    "PLPSortOrdering": "ranking",
+    "ClientIdKey": "#PGbjWp4wv4u+4C4s204EyQ==\n",
+    "CriteoDefaultMidBannerRenderPosition": {
+      "nl": "7"
+    },
+    "S1_GandalfFoldersUrl": {
+      "nl": "https://elab20mobile.blob.core.windows.net/kv-mobile-s1/gandalf/kvn/s1/homepage/gandalf-folders-kvn-s1-nl.json"
+    },
+    "S1_BaseUrlImages": "https://api.cmb8j9fjhz-emea2aswa1-s1-public.model-t.cc.commerce.ondemand.com/",
+    "TaxonomyFreeShippingBanner": "/gratisverzenden",
+    "OrderConfirmationURL": "https://www.kruidvat.nl/checkout/orderConfirmation/",
+    "D1_GandalfAccountUrl": {
+      "nl": "https://elab20mobile.blob.core.windows.net/kv-mobile-s1/gandalf/kvn/s1/homepage/gandalf-account-kvn-s1-nl.json"
+    },
+    "S2_ClientSecret": "#BqqoLp685irzaMq7ih9njA==\n",
+    "BaseUrl": "https://www.kruidvat.nl",
+    "FastlaneUrl": "http://kruidvat.nl",
+    "RunningGuyUrl": {
+      "nl": "https://digital.kruidvat.nl/loyalty-banner"
+    },
+    "CriteoSponsoredGridPrdPosition": {
+      "nl": "criteo.sponsored.prd.grid.position.nl_NL"
+    },
+    "TaxonomyCarouselElementsNumber": 10,
+    "S1_OrderConfirmationURL": "https://api.cmb8j9fjhz-emea2aswa1-s1-public.model-t.cc.commerce.ondemand.com/checkout/orderConfirmation/",
+    "IsRegMarketingAlternate": true,
+    "S2_HomeUrl": "https://api.cmb8j9fjhz-emea2aswa1-s2-public.model-t.cc.commerce.ondemand.com/apphome",
+    "PLPMasterBrandNameFacetCode": "masterBrandName",
+    "CustomerServiceWebAddress": {
+      "nl": "https://service.kruidvat.nl/"
+    },
+    "NavigationURL": {
+      "nl": "https://app.kruidvat.nl/kv-mobile-p1/navigation/asw2-navigation_kvn-p1_nl_2.1.json"
+    },
+    "HiddenFacets": [
+      "pid"
+    ],
+    "PurchasedProductsInOfferPaths": [
+      "/purchasedproductsinoffer"
+    ],
+    "PurchasedProductsPaths": [
+      "/purchasedproducts"
+    ],
+    "MyKvClubUrl": {
+      "nl": "https://www.kruidvat.nl/kruidvatapp"
+    },
+    "MyKvClubPaths": [
+      "my-account"
+    ],
+    "EnableAppReview": true,
+    "MedGuideUrl": "https://themedguidecompany-kruidvat.netlify.app/symptom-checker",
+    "MedGuideProductUrl": "https://themedguidecompany-kruidvat.netlify.app/medicine/",
+    "MedGuideCategoryCodes": [
+      "29536079",
+      "30266006"
+    ],
+    "ClientSecret": "#9uRLz8/JOewJPTFHSVSVIkhwSeXz2ZG1j+/TTx/0PQI=\n",
+    "S2_BaseUrlImages": "https://api.cmb8j9fjhz-emea2aswa1-s2-public.model-t.cc.commerce.ondemand.com/",
+    "D1_ClientIdKey": "#QvBQm5yfRWIno7cwVVgK7A==\n",
+    "AdyenClientKey": "#6TszChdYj1O4crJjS02KTLT0yqQCV9XiQnMubE8cQHjqOdDhMtmMIEH06HslIBmj\n",
+    "S1_AdyenClientKey": "#7L1E3ZGMY5qJaDN5PrPRp4SZcDoSCutCR7d6Vqf5zvXLkK3Vd6RuZX5gK8lkSoma\n",
+    "PDPLastViewedProductsMaxNumber": 10,
+    "PDPPromotedProductsMaxNumber": 10,
+    "ReturnProductsURL": "https://service.kruidvat.nl/ruilen-retourneren",
+    "PickupAllowedDeliveryModes": [
+      "CCS",
+      "CCT"
+    ],
+    "PTLPFreeShippingCategoryUid": "cmsitem_01028019",
+    "PTLPDayAndWeekendPromotionsCategoryUid": "cmsitem_01028030",
+    "PTLPOnlyInStoreCategoryUid": "PromoTileCategoryOnlyInStore",
+    "FolderKvUrlPath": {
+      "nl": "/folders/folder?path="
+    },
+    "FolderBaseUrl": {
+      "nl": "https://folder.kruidvat.nl"
+    },
+    "EngagementEnabledUrls": [
+      {
+        "type": "engagementCampaign",
+        "urlComponent": "absolute",
+        "pattern": ".*mini-games\\.tech.*"
+      }
+    ],
+    "EngagementCampaignConsentId": "PERSONALIZED_RECOMMENDATIONS",
+    "EngagementModulus": "00a22331772b9b94b4b8c60fe314e583741b36fe869b5a90687cd839f1e5a26806d2b296091bbd6ea66677a461bbd77ee03a788075edc04954a27a399478da93cc29e3f39942b98d5217957e7f7b4bc4bb3d5fe25afa191d05baa6b71721e0d12f661831e1fe7587a3e2dc5a5e0ee52a594409709f80a7e2f8348ea1e19048defe5e177f578a8e99fc7671c5e7c23f7f57185e4b0bc051f25a44424abbabad9b55ccf678e19ce01cf0e5f1f4cc6746882560ee013d5e24b6ce9480e4f569e1d1b5fc0cdd4d0a2baae5ab8dc9470e162712feede1662630bea86476fbf33052d3be3f866e500afe48a9be8c8a7915bf175a6b690908ff5ca62d5032243676be206d",
+    "MaintenanceType": "REGULAR_SEASON",
+    "MaintenanceURL": {
+      "nl": "https://folder.kruidvat.nl/"
+    },
+    "MaintenanceBlackFriday": {
+      "nl": {
+        "header": "https://app.kruidvat.nl/kv-mobile-p1/nl/images/header_black_friday_nl.png",
+        "image": "https://app.kruidvat.nl/kv-mobile-p1/nl/images/img_black_friday_nl.png",
+        "title": "We snappen dat je deze deals wilt Hebbe - hebbe - hebbe!",
+        "subtitle": "Wij zijn op dit moment druk bezig om ervoor te zorgen dat jij straks je megadeals kunt scoren!",
+        "button": "Probeer opnieuw",
+        "tipTitle": "Tip!",
+        "tipContent": "Je kan vanaf 01.00 uur jouw megadeals bestellen. Da’s toch echt om hebberig van te worden. Bekijk tijdens het wachten de <a href=\"https://folder.kruidvat.nl\">folder</a>."
+      }
+    },
+    "S1_TestLoyaltyCampaignURL": {
+      "nl": "https://kruidvat-dev-nl.mini-games.tech/"
+    },
+    "S1_TestLoyaltyCampaignShouldDisplayEntryPointButton": false,
+    "AdjustAppTokenKey": "#vpeZTrnWsanPKzBJl\/1nHg==\n",
+    "AdjustSignUpEventTokenKey": "#13T\/+6Hi117tikbY1RUlgg==\n",
+    "AdjustLoginEventTokenKey": "#YtJtNg03h\/rE8wplFQHPuA==\n",
+    "AdjustActivateMemberCardEventTokenKey": "#vQ+c19PmmA\/fML2qck87fQ==\n",
+    "AdjustPurchaseEventTokenKey": "#75JoVDudyl9bzHp5Tk3xgg==\n",
+    "AdjustMetaReferrerToken": "#OOzjWh+ZKxmqn6DPbe8IMg==\n",
+    "ShouldCartShowBasePriceWithFullDiscount": false,
+    "QueueItEnabled": true,
+    "QueueItAliasId": "kruidvat",
+    "QueueItCustomerId": "elabeurope",
+    "QueueItLayoutName": "KVPeakPeriodLayout",
+    "S1_QueueItEnabled": false,
+    "S1_QueueItAliasId": "testmobile",
+    "S1_QueueItCustomerId": "elabeurope",
+    "S1_QueueItLayoutName": "00000000-0000-0000-0000-000000000000",
+    "ClubCash4PointsDetailsImageURL": {
+      "nl": "https://app.kruidvat.nl/kv-mobile-p1/nl/images/header_cash4points_detail_nl.jpg"
+    },
+    "IsCartBuyAgainEnabled": true,
+    "BabyClubTermsAndConditions": {
+      "nl": "https://www.kruidvat.nl/medias/sys_master/root/h09/h0c/30812567928862/Actievoorwaarden%20-%20Nederland%20-%20babybox%20-%202024/Actievoorwaarden-Nederland-babybox-2024.pdf"
+    },
+    "S1_Shop4NopOfflineProductsPageId": "cmsitem_00712008",
+    "Shop4NopOfflineProductsPageId": "cmsitem_00577006",
+    "Shop4NopOfflineProductsSlotsPositions": {
+      "description": "ComponentBlock1",
+      "titleAndTiles": "ComponentBlock11",
+      "bottomLink": "ComponentBlock31"
+    },
+    "Shop4NopOnlineTitleWithSubtitleComponent": "S4NTitleWithSubtitleComponent",
+    "Shop4NopOnlineProductsLinkComponent": "cmsitem_00754001",
+    "DigitalSavingsGandalfPageId": {
+      "nl": "digitalsavings"
+    },
+    "DeliveryPickupFallbackMinDaysHybrisKey": "delivery.promise.fallback.pickup.min.days",
+    "DeliveryPickupFallbackMaxDaysHybrisKey": "delivery.promise.fallback.pickup.max.days",
+    "DeliveryHomeFallbackMinDaysHybrisKey": "delivery.promise.fallback.hd.min.days",
+    "DeliveryHomeFallbackMaxDaysHybrisKey": "delivery.promise.fallback.hd.max.days",
+    "LoyaltyPointsUpdateIntervalHybrisKey": "loyaltyinfo.expiration.seconds",
+    "ShouldLockPortrait": true,
+    "GandalfLastOrderComponentOrdersCount": 2,
+    "SplashDisplayInfoDelayMillis": 5000,
+    "ShouldCreateCartOnBadRequest": false,
+    "AccessibilityURL": {
+      "nl": "https://www.kruidvat.nl/toegankelijkheidsverklaring"
+    },
+    "TestsGandalfPageSecret": "#yhgrkdOLPnyxTfvj/ttG9g==#",
+    "TestGandalfPageURL": {
+      "nl": "https://app.kruidvat.nl/kv-mobile-p1/gandalf/kvn/p1/homepage/gandalf-test_new_functionalities-kvn-p1-nl.json"
+    },
+    "S1_TestGandalfPageURL": {
+      "nl": "https://elab20mobile.blob.core.windows.net/kv-mobile-s1/gandalf/kvn/s1/homepage/gandalf-test_new_functionalities-kvn-s1-nl.json"
+    },
+    "GoogleWalletConfigurationKey": {
+      "nl": "#3WkRVw4WHkU/KJBsXGjXL4mpEDvnW43VhxYtapCfSXXtj1h/p3ixx2iA0gvPt5Fr9ktuWyNSmpGGNYLkOPKm2w6xi/vShYHSH2LvRoEJ9qoHHigQdmfJW5iOp6T/TmCVT8J4bwKhW1QNsxC8Ukr2/3JH7eEO0/tVeIfTsMMJNwGQcR+KPvCnGSdHmU4VJtc127hMNa3Bqc3SH3ssoPo3eQO1P/9lSPB7AFxeRgUakvJBVf7WtKf+tHeEx9ii+OUpZyTu684jw0rcgoQpTbKEvwHbfbKtXa33mBSNTOuYfMj1f/3KkL1iC0LPPP2nL3XNW8cdmxhZWqdslNTBJceprNKvBbZnpc6CH7wiDVWqNdAGUpmbAJMB+m23C7cbCeyziQLFueA0jUhjXpf5AtsbYZK4atQ5SfQ2yZTcnrxtncBenMYxylY5qXhow9+rEqr8pVBFjMhtqQLv6M0HES08xialfsAEUXdEeMm3uN85sX/PCNh0m8tbqfdcyw5OX2hotNPCs4jfahu75IMM442uc4NeQ3wnc31zmscJm4iFXWKT46A7FHH3eSIYN+VSm42ztVuQ5NKbE1K0oDds1sAsEW1vEorNuhPY9K/dh7VI+HnDl6NtN7CQ2sHeARlPXj+7e+o1zkBXJWE1aCawvCyt9rp0kcS7zO0q71LdX9XMziup7L9vb0NubLsLI/lDqm0izhCffov9c8pV5KsfnPdWcLHmXKOzzmyd8ydd8zf1xoNINd7+i6XSEGlXsHOyOz7sDbI1lVWlDpNlX2YPgfrMGxEnhdJvpTgIsCC4k3Rxu2ReUxHan9BPhANb0WX2MJC7aClyVjqP8xdATz+wOBNEaGqntLVDneA1QkZwDffipa7DwYS0IuSwhyd3UpTfwldzCaagN0FJ3FdAcem783odwnGJe0eMdfeUYVCtkZX9V8zA4zefAik8OuOK8AWgjrRP+i2V9jer67PnIQgR2MrifbNmqlMdKn93xhFd4cTB7L41sKHzThsXLhi+5v/Mx7D+cMqBMdYVXMKq0kGHs+4XYJyK7zl+93q393bqVOOTKs9rCaI4mIWwIUb+f2BiHkv4IVjvoIROTvV5vVFccIew4BUPvDLo51wdrPF34LqX7XWiAR1+An5l3KTPtjba6PF2CrW0Jn+fUpq1mSi9YUOSGwWDVHUuKZd6HZN7Zt0TYV1E/KOzmKLJRzOHhqzW6GhzqjW14SSPWEsH5p4bZ0RNA77HKu6zX/YLz77cQXodENPZdlftRk4IdvSt7cGrCXIQB8ZO2fAXJF0BIi340LWm4b/lfUNdD5rDXmBHdow4F3ajr6SmEHsir494E5oM+m5/z1yto2nw/JNpo0t/UhEPT4A5UwgKtZvAZWtlNSFm06InjhN9VRL2FtVmHeWw9Zc/j22NI/peqqxfr7CQyHMZVsj+fxFTCU88pU2hyiYH0yx8Z4uXahPS39ZvBCpMqGioIbC1AzsmcSVd1UPBXRStGz7zpWM/z4oBCSVCUSiGopRDRujuDNkbL8/yWYH4pD18TUC+/vjSJLWvZEXmYuemF4pFv7s9ZsUYsCs9UAjwn5YMQxdL3nUs4nRIzhqQSDpyENmvYuBEKg/aay/wr8DYq4TfekPFXDUTOmwTny4rO0V2B6eplYE41C3usUwhJv8h050Tksbom5EIJPZJwnRQpVJsIg70w6RnfPPUSi0Wv0FFsYO1+Yt2ejnsfxgz7MonD26kyb37Tnys9GO+02N6wP/VIkgv2OzRM7YK7DNZiFEBD645vw51hmRjNlMOWynI7cHEXCT0yc/zYxI74ViHat6fcKdFQ7HrEBHNaIVcmPCN4T6+y5nAmK/wiowZDl/xO/f4vRijrrCp9EjcNvzY/hEfqZKSuPbmKH9SnglST2Y="
+    },
+    "S1_GoogleWalletConfigurationKey": {
+      "nl": "#3WkRVw4WHkU/KJBsXGjXL4mpEDvnW43VhxYtapCfSXXtj1h/p3ixx2iA0gvPt5Fr9ktuWyNSmpGGNYLkOPKm2w6xi/vShYHSH2LvRoEJ9qoHHigQdmfJW5iOp6T/TmCVT8J4bwKhW1QNsxC8Ukr2/3JH7eEO0/tVeIfTsMMJNwGQcR+KPvCnGSdHmU4VJtc127hMNa3Bqc3SH3ssoPo3eQO1P/9lSPB7AFxeRgUakvJBVf7WtKf+tHeEx9ii+OUp2QdxPfd42YwpfTFZF6zlQMJnj9lmFKqI0FNfTf6B/z5EtvPJFW18EwH7E8TZQvjf3Zxd729Hz1/Hfhk6Z8BzbGH3NiHY4AcIyH5eWEbgyU29EAX5CGDj+MyAexzHQnZYFi4uM7VKR2Ji4h+SOvQImaEsFgCqay0iRjom14a6MHe/o5obUNigjXYARWBLZfmA+9hzvVlLhdB5phhfJYUu1ErUA5/esAAtJ6LDgGJZwcdZnEoToQK5Oq55WTUzFA/jrorS+w2DcxPhyWx167RdyJPzetV/nNOKbFJjQpbJf1zFvbMbg/uInSobKPcnbURYdq4MO165RfSOXfVP+OtVmfGyDRjkSQ5pddl91P5EMEMpH9mFYQbZK/sqVSE8xC7wYzTY9NrpDcrplPxaTa7dOI0bBuJznL2TXHdjnaJEAXY2pEHnNEs9qaHXIRkMY0JYy2KJzPXGnoU765p6cCcC7vmUP2yD4cUI9FnYilkZl3f6Rw31Ef+W4zA+G8lgUxBavNZ2EOS7RWumMKPwJWJQp4XpThrEJsqAaxtS5CQ7YmR80Y0U7xzHBa9jHecSFCw3hwFNevZNKaZFe1eUZs7YctvFfhlj64uy99mDORRr5n5hzfa4Xjb0a782ZeE7aIwr6b94it4CFC4xGyDrsFW26ZFetxkpB9WfzxMzL/S09mIVIhGPQElGo+ZvjNeT4Sckvpt5aTRETlL9x0LYJ+zdusRxcgOzVEuAR0goE3VHQuZMuTDCvd6P28/yTADXHg3pF8ds2qVA04bYTgx2OSM+37E6lGbXqeH5LSDXp7sA6XOzAF5NoIxJBx+ow6+KDcvuKahqQsGU/OprJBfbRYAEi2pSSu7FPxj5f/ssQxfIHpRpBIa1yjWdcT5QYAKJb4qvsFDGHnNRvzC6Eo+15WT2Z78fMeDIZRWuryUt2j2QrSaKBNrAubCHIYvr5ieOwEjP3UbCu63Hf9lm6llk1m45DV2ruBCRgqZ3yfmOteySqxPPuVymi6sdBuxV6H/7mpLD7yv8l46LYp9+/Mk5mMKAu59nKyoqlDNODHax61VtBRy9jQ8QzhaC7+mlWGsyf48zQwGp/92zbnIZ82BYOj8+z3M3LEazvcow+lZqsCT3GiNcUvHXzX0bvtdqh+4tOSXrHzJ+zni/DZQFhTYl3MPXCgn6savkUU2X+boJcsi05Nh6xwqk8sV3pBC3RyknWescIlLzLLwJYuE443vxTR8E0EsTBi4ALZibz1Lw4HPuUOHHNToYC6X0Jfk4Tw7mJe3RhRku+bTvplC9ahwqzk/dKCPLOTzk8CuZHiqIa8GwVyAWJo2NN5CHOXdhDuWPeCWL9V81Id4UTmY5bVBX2Vj0UZ45nECTe3ndKzJdiirVlMGw2GjnpB5F0jfhjruh5j7fm/VV8phpnl2Gl5kYpzJRfhEHnMauHq83G6T4lmnxLTMVu1qFI4UrF7v1KFHcj53PGbO1iqPPTEXR9Un0iyE8fv1SVahgkgEme9yHKksa27N99d7epQFZ2WE8ecR2eIw800jnzSY463IcO/H5sWksPoqJG/RVuQ8LdLrzgGiTYNWsbFzT04XOFl/04jwvynFMLeC1YSo8m62RhPoT4xb3ng5ssnF29mo8oHfe83PHFdfmOyRC7GIwI84upuicvjv6vsffELQpZq/ovpRq7F6VwA=="
+    },
+    "S2_GoogleWalletConfigurationKey": {
+      "nl": "#3WkRVw4WHkU/KJBsXGjXL4mpEDvnW43VhxYtapCfSXXtj1h/p3ixx2iA0gvPt5Fr9ktuWyNSmpGGNYLkOPKm2w6xi/vShYHSH2LvRoEJ9qoHHigQdmfJW5iOp6T/TmCVT8J4bwKhW1QNsxC8Ukr2/3JH7eEO0/tVeIfTsMMJNwGQcR+KPvCnGSdHmU4VJtc127hMNa3Bqc3SH3ssoPo3eQO1P/9lSPB7AFxeRgUakvJBVf7WtKf+tHeEx9ii+OUp2QdxPfd42YwpfTFZF6zlQMJnj9lmFKqI0FNfTf6B/z5EtvPJFW18EwH7E8TZQvjf3Zxd729Hz1/Hfhk6Z8BzbGH3NiHY4AcIyH5eWEbgyU29EAX5CGDj+MyAexzHQnZYFi4uM7VKR2Ji4h+SOvQImaEsFgCqay0iRjom14a6MHe/o5obUNigjXYARWBLZfmA+9hzvVlLhdB5phhfJYUu1ErUA5/esAAtJ6LDgGJZwcdZnEoToQK5Oq55WTUzFA/jrorS+w2DcxPhyWx167RdyJPzetV/nNOKbFJjQpbJf1zFvbMbg/uInSobKPcnbURYdq4MO165RfSOXfVP+OtVmfGyDRjkSQ5pddl91P5EMEMpH9mFYQbZK/sqVSE8xC7wYzTY9NrpDcrplPxaTa7dOI0bBuJznL2TXHdjnaJEAXY2pEHnNEs9qaHXIRkMY0JYy2KJzPXGnoU765p6cCcC7vmUP2yD4cUI9FnYilkZl3f6Rw31Ef+W4zA+G8lgUxBavNZ2EOS7RWumMKPwJWJQp4XpThrEJsqAaxtS5CQ7YmR80Y0U7xzHBa9jHecSFCw3hwFNevZNKaZFe1eUZs7YctvFfhlj64uy99mDORRr5n5hzfa4Xjb0a782ZeE7aIwr6b94it4CFC4xGyDrsFW26ZFetxkpB9WfzxMzL/S09mIVIhGPQElGo+ZvjNeT4Sckvpt5aTRETlL9x0LYJ+zdusRxcgOzVEuAR0goE3VHQuZMuTDCvd6P28/yTADXHg3pF8ds2qVA04bYTgx2OSM+37E6lGbXqeH5LSDXp7sA6XOzAF5NoIxJBx+ow6+KDcvuKahqQsGU/OprJBfbRYAEi2pSSu7FPxj5f/ssQxfIHpRpBIa1yjWdcT5QYAKJb4qvsFDGHnNRvzC6Eo+15WT2Z78fMeDIZRWuryUt2j2QrSaKBNrAubCHIYvr5ieOwEjP3UbCu63Hf9lm6llk1m45DV2ruBCRgqZ3yfmOteySqxPPuVymi6sdBuxV6H/7mpLD7yv8l46LYp9+/Mk5mMKAu59nKyoqlDNODHax61VtBRy9jQ8QzhaC7+mlWGsyf48zQwGp/92zbnIZ82BYOj8+z3M3LEazvcow+lZqsCT3GiNcUvHXzX0bvtdqh+4tOSXrHzJ+zni/DZQFhTYl3MPXCgn6savkUU2X+boJcsi05Nh6xwqk8sV3pBC3RyknWescIlLzLLwJYuE443vxTR8E0EsTBi4ALZibz1Lw4HPuUOHHNToYC6X0Jfk4Tw7mJe3RhRku+bTvplC9ahwqzk/dKCPLOTzk8CuZHiqIa8GwVyAWJo2NN5CHOXdhDuWPeCWL9V81Id4UTmY5bVBX2Vj0UZ45nECTe3ndKzJdiirVlMGw2GjnpB5F0jfhjruh5j7fm/VV8phpnl2Gl5kYpzJRfhEHnMauHq83G6T4lmnxLTMVu1qFI4UrF7v1KFHcj53PGbO1iqPPTEXR9Un0iyE8fv1SVahgkgEme9yHKksa27N99d7epQFZ2WE8ecR2eIw800jnzSY463IcO/H5sWksPoqJG/RVuQ8LdLrzgGiTYNWsbFzT04XOFl/04jwvynFMLeC1YSo8m62RhPoT4xb3ng5ssnF29mo8oHfe83PHFdfmOyRC7GIwI84upuicvjv6vsffELQpZq/ovpRq7F6VwA=="
+    },
+    "D1_GoogleWalletConfigurationKey": {
+      "nl": "#3WkRVw4WHkU/KJBsXGjXL4mpEDvnW43VhxYtapCfSXXtj1h/p3ixx2iA0gvPt5Fr9ktuWyNSmpGGNYLkOPKm2w6xi/vShYHSH2LvRoEJ9qoHHigQdmfJW5iOp6T/TmCVT8J4bwKhW1QNsxC8Ukr2/3JH7eEO0/tVeIfTsMMJNwGQcR+KPvCnGSdHmU4VJtc127hMNa3Bqc3SH3ssoPo3eQO1P/9lSPB7AFxeRgUakvJBVf7WtKf+tHeEx9ii+OUp2QdxPfd42YwpfTFZF6zlQMJnj9lmFKqI0FNfTf6B/z5EtvPJFW18EwH7E8TZQvjf3Zxd729Hz1/Hfhk6Z8BzbGH3NiHY4AcIyH5eWEbgyU29EAX5CGDj+MyAexzHQnZYFi4uM7VKR2Ji4h+SOvQImaEsFgCqay0iRjom14a6MHe/o5obUNigjXYARWBLZfmA+9hzvVlLhdB5phhfJYUu1ErUA5/esAAtJ6LDgGJZwcdZnEoToQK5Oq55WTUzFA/jrorS+w2DcxPhyWx167RdyJPzetV/nNOKbFJjQpbJf1zFvbMbg/uInSobKPcnbURYdq4MO165RfSOXfVP+OtVmfGyDRjkSQ5pddl91P5EMEMpH9mFYQbZK/sqVSE8xC7wYzTY9NrpDcrplPxaTa7dOI0bBuJznL2TXHdjnaJEAXY2pEHnNEs9qaHXIRkMY0JYy2KJzPXGnoU765p6cCcC7vmUP2yD4cUI9FnYilkZl3f6Rw31Ef+W4zA+G8lgUxBavNZ2EOS7RWumMKPwJWJQp4XpThrEJsqAaxtS5CQ7YmR80Y0U7xzHBa9jHecSFCw3hwFNevZNKaZFe1eUZs7YctvFfhlj64uy99mDORRr5n5hzfa4Xjb0a782ZeE7aIwr6b94it4CFC4xGyDrsFW26ZFetxkpB9WfzxMzL/S09mIVIhGPQElGo+ZvjNeT4Sckvpt5aTRETlL9x0LYJ+zdusRxcgOzVEuAR0goE3VHQuZMuTDCvd6P28/yTADXHg3pF8ds2qVA04bYTgx2OSM+37E6lGbXqeH5LSDXp7sA6XOzAF5NoIxJBx+ow6+KDcvuKahqQsGU/OprJBfbRYAEi2pSSu7FPxj5f/ssQxfIHpRpBIa1yjWdcT5QYAKJb4qvsFDGHnNRvzC6Eo+15WT2Z78fMeDIZRWuryUt2j2QrSaKBNrAubCHIYvr5ieOwEjP3UbCu63Hf9lm6llk1m45DV2ruBCRgqZ3yfmOteySqxPPuVymi6sdBuxV6H/7mpLD7yv8l46LYp9+/Mk5mMKAu59nKyoqlDNODHax61VtBRy9jQ8QzhaC7+mlWGsyf48zQwGp/92zbnIZ82BYOj8+z3M3LEazvcow+lZqsCT3GiNcUvHXzX0bvtdqh+4tOSXrHzJ+zni/DZQFhTYl3MPXCgn6savkUU2X+boJcsi05Nh6xwqk8sV3pBC3RyknWescIlLzLLwJYuE443vxTR8E0EsTBi4ALZibz1Lw4HPuUOHHNToYC6X0Jfk4Tw7mJe3RhRku+bTvplC9ahwqzk/dKCPLOTzk8CuZHiqIa8GwVyAWJo2NN5CHOXdhDuWPeCWL9V81Id4UTmY5bVBX2Vj0UZ45nECTe3ndKzJdiirVlMGw2GjnpB5F0jfhjruh5j7fm/VV8phpnl2Gl5kYpzJRfhEHnMauHq83G6T4lmnxLTMVu1qFI4UrF7v1KFHcj53PGbO1iqPPTEXR9Un0iyE8fv1SVahgkgEme9yHKksa27N99d7epQFZ2WE8ecR2eIw800jnzSY463IcO/H5sWksPoqJG/RVuQ8LdLrzgGiTYNWsbFzT04XOFl/04jwvynFMLeC1YSo8m62RhPoT4xb3ng5ssnF29mo8oHfe83PHFdfmOyRC7GIwI84upuicvjv6vsffELQpZq/ovpRq7F6VwA=="
+    },
+    "CDCMaskingEnabledHybrisKey": "cdc.masking.enabled",
+    "UniversalLinkManagerConfiguration": {
+      "supportedLinks": [
+        {
+          "type": "appScreen",
+          "pattern": ".*/login$",
+          "urlComponent": "path",
+          "screenName": "login"
+        },
+        {
+          "type": "appScreen",
+          "pattern": ".*/aanmelden$",
+          "urlComponent": "path",
+          "screenName": "registration"
+        },
+        {
+          "type": "appScreen",
+          "pattern": ".*/mijnkruidvat$",
+          "urlComponent": "path",
+          "screenName": "profile"
+        },
+        {
+          "type": "appTab",
+          "pattern": ".*/membercorner$",
+          "urlComponent": "path",
+          "tabName": "kvclub"
+        },
+        {
+          "type": "appTab",
+          "pattern": ".*/kruidvatclub",
+          "urlComponent": "path",
+          "tabName": "kvclub"
+        },
+        {
+          "type": "appTab",
+          "pattern": ".*/gratisproducten$",
+          "urlComponent": "path",
+          "tabName": "kvclub"
+        },
+        {
+          "type": "appTab",
+          "pattern": ".*/extrapunten$",
+          "urlComponent": "path",
+          "tabName": "kvclub"
+        },
+        {
+          "type": "appTab",
+          "pattern": ".*/welkomstcadeau$",
+          "urlComponent": "path",
+          "tabName": "kvclub"
+        },
+        {
+          "type": "appTab",
+          "pattern": ".*/clubacties$",
+          "urlComponent": "path",
+          "tabName": "kvclub"
+        },
+        {
+          "type": "appTab",
+          "pattern": ".*/armoedefonds-doneer$",
+          "urlComponent": "path",
+          "tabName": "kvclub"
+        },
+        {
+          "type": "appTab",
+          "pattern": ".*/extrakorting$",
+          "urlComponent": "path",
+          "tabName": "kvclub"
+        },
+        {
+          "type": "gandalfScreen",
+          "pattern": "^/digitaalsparen(/.*)?$",
+          "urlComponent": "path",
+          "screenName": "digitalSavings"
+        },
+        {
+          "type": "appTab",
+          "pattern": ".*/extrakorting-mobile$",
+          "urlComponent": "path",
+          "tabName": "kvclub"
+        },
+        {
+          "type": "appScreen",
+          "pattern": ".*/my-account/newsletter$",
+          "urlComponent": "path",
+          "screenName": "user_preferences"
+        },
+        {
+          "type": "appScreen",
+          "pattern": ".*/my-account/loyaltycard",
+          "urlComponent": "path",
+          "screenName": "loyalty_card"
+        }
+      ]
+    },
+    "GandalfMappingUrl": {
+      "nl": "https://app.kruidvat.nl/kv-mobile-p1/gandalf/kvn/p1/pages/gandalf-pages-kvn-p1-nl.json"
+    },
+    "S1_GandalfMappingUrl": {
+      "nl": "https://elab20mobile.blob.core.windows.net/kv-mobile-s1/gandalf/kvn/s1/pages/gandalf-pages-kvn-s1-nl.json"
+    },
+    "GandalfMappingCacheSeconds":  300,
+    "GSESEnabledHybrisKey": "gses.product.attributes.enabled",
+    "GSESMoreInfoLink": "https://www.kruidvat.nl/nature-impact-score",
+    "WaitingRoomConfiguration": {
+      "apiBaseURL": "app.kruidvat.nl",
+      "webBaseURL": "www.kruidvat.nl",
+      "siteID": "kvn",
+      "backgroundDelayRefresh": 3600000,
+      "enabled": true
+    },
+    "S1_WaitingRoomConfiguration": {
+      "apiBaseURL": "api-s1.kruidvat.nl",
+      "webBaseURL": "www-s1.kruidvat.nl",
+      "siteID": "kvn",
+      "backgroundDelayRefresh": 3600000,
+      "enabled": true
+    },
+    "Bloomreach": {
+      "nl": {
+        "AccountId": "7062",
+        "DomainKey": "kruidvat_nl_nl",
+        "BaseUrl": "https://v{{app-version}}-android.app.kruidvat.nl/"
+      }
+    },
+    "PromoBoxConsignmentEnabledKey": "promobox.consignment.enabled",
+    "ShouldEnableSpartacusWebViewLocalStorage": true
+  }
+}

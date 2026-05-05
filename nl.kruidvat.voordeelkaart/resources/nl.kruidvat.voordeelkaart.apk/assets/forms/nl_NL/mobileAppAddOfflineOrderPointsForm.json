@@ -1,0 +1,109 @@
+{
+	"id": "mobileAppAddOfflineOrderPointsForm",
+	"steps": [
+		{
+			"fields": [
+				{
+					"constraints": [
+						{
+							"deferred": false,
+							"errorMessage": "De datum mag niet meer dan een jaar in het verleden liggen en kan niet in de toekomst zijn.",
+							"id": "PastOrPresent_ClaimedPointsRequestWsDTO_receiptDate",
+							"parameters": {},
+							"type": "pastOrPresent"
+						},
+						{
+							"deferred": false,
+							"errorMessage": "De datum mag niet meer dan een jaar in het verleden liggen en kan niet in de toekomst zijn.",
+							"id": "AgeVerification_ClaimedPointsRequestWsDTO_receiptDate",
+							"parameters": {
+							  "max": 0
+							},
+							"type": "ageVerification"
+						},
+						{
+							"deferred": false,
+							"errorMessage": "De datum mag niet meer dan een jaar in het verleden liggen en kan niet in de toekomst zijn.",
+							"id": "NotEmpty_ClaimedPointsRequestWsDTO_receiptDate",
+							"parameters": {},
+							"type": "required"
+						}
+					],
+					"dtoFields": [
+						"receiptDate"
+					],
+					"name": "receiptDate",
+					"placeholder": "DD-MM-YYYY",
+					"readOnly": false,
+					"title": "Aankoopdatum",
+					"tooltip": "https://www.kruidvat.nl/imgsrv/prd/KVN/Campaigns/ForgottenPoints/aankoopdatumOrderDateV3.PNG",
+					"type": "DATE"
+				},
+				{
+					"constraints": [
+						{
+							"deferred": false,
+							"errorMessage": "Voorbeeld: #1234. Het kassabonnummer staat onderin je bon en begint altijd met een #.",
+							"id": "NotEmpty_ClaimedPointsRequestWsDTO_receiptNumber",
+							"parameters": {},
+							"type": "required"
+						},
+						{
+							"deferred": false,
+							"errorMessage": "Voorbeeld: #1234. Het kassabonnummer staat onderin je bon en begint altijd met een #.",
+							"id": "Pattern_ClaimedPointsRequestWsDTO_receiptNumber",
+							"parameters": {
+								"flags": [
+									"UNICODE_CASE"
+								],
+								"regex": "^#([0-9])+$"
+							},
+							"type": "pattern"
+						}
+					],
+					"defaultValue": "#",
+					"dtoFields": [
+						"receiptNumber"
+					],
+					"name": "receiptNumber",
+					"readOnly": false,
+					"label": "Kassabonnummer",
+					"tooltip": "https://www.kruidvat.nl/imgsrv/prd/KVN/Campaigns/ForgottenPoints/kassabonnummerTransactionIdV3.PNG",
+					"type": "TEXT"
+				},
+				{
+					"constraints": [
+						{
+							"deferred": false,
+							"errorMessage": "Voer het aankoopbedrag met komma in zoals deze op jouw kassabon staat. Rond dit bedrag niet zelf af. Bedrag kan maximaal 100 euro zijn.",
+							"id": "NotEmpty_ClaimedPointsRequestWsDTO_receiptTotalAmount",
+							"parameters": {},
+							"type": "required"
+						},
+						{
+							"deferred": false,
+							"errorMessage": "Voer het aankoopbedrag met komma in zoals deze op jouw kassabon staat. Rond dit bedrag niet zelf af. Bedrag kan maximaal 100 euro zijn.",
+							"id": "Max_ClaimedPointsRequestWsDTO_receiptTotalAmount",
+							"parameters": {
+								"max": 100
+							},
+							"type": "max"
+						}
+					],
+					"dtoFields": [
+						"receiptTotalAmount"
+					],
+					"name": "receiptTotalAmount",
+					"readOnly": false,
+					"label": "Aankoopbedrag",
+					"tooltip": "https://www.kruidvat.nl/imgsrv/prd/KVN/Campaigns/ForgottenPoints/aankoopbedragOrderAmountV3.PNG",
+					"type": "NUMBER"
+				}
+			],
+			"popUp": false,
+			"prefilled": false
+		}
+	],
+	"submit": "/claimpoints",
+	"submitMethod": "POST"
+}

@@ -1,0 +1,378 @@
+{
+  "id": "mobileAppRegistrationForm",
+  "steps": [
+    {
+      "fields": [
+        {
+          "constraints": [
+            {
+              "errorMessage": "Vul een e-mailadres in",
+              "parameters": {},
+              "type": "required"
+            },
+            {
+              "errorMessage": "Een geldig e-mailadres bevat een “@” (apenstaartje) en een “.” (punt)",
+              "parameters": {
+                "max": 99,
+                "min": 1
+              },
+              "type": "length"
+            },
+            {
+              "errorMessage": "Een geldig e-mailadres bevat een “@” (apenstaartje) en een “.” (punt)",
+              "parameters": {
+                "flags": ["CASE_INSENSITIVE"],
+                "regex": "^[a-zA-Z0-9._%+-]{1,60}@[a-zA-Z0-9.+-]+\\.[a-zA-Z]+$"
+              },
+              "type": "pattern"
+            }
+          ],
+          "dtoFields": ["uid", "defaultAddress.email"],
+          "name": "uid",
+          "placeholder": "E-mailadres",
+          "readOnly": false,
+          "title": "Vul je email adres in",
+          "tooltip": "&lt;strong&gt;Waarvoor hebben wij je e-mailadres nodig?&lt;/strong&gt;&lt;p&gt;In de toekomst kan je je e-mailadres gebruiken om in te loggen. Daarnaast gebruiken we je e-mailadres om je te informeren over je bestellingen en in sommige gevallen voor aanbiedingen en nieuws op jou afgestemd&lt;/p&gt;",
+          "type": "TEXT"
+        }
+      ],
+      "popUp": false,
+      "prefilled": false,
+      "submit": "/forms/mobileAppRegistrationForm/steps/mobile_registration_step_1/validation",
+      "title": "Inloggen of maak een profiel aan"
+    },
+    {
+      "fields": [
+        {
+          "constraints": [
+            {
+              "deferred": false,
+              "errorMessage": "minimaal 8 tekens",
+              "parameters": {
+                "regex": ".{8,99}"
+              },
+              "type": "pattern"
+            },
+            {
+              "deferred": false,
+              "errorMessage": "minimaal 1 cijfer",
+              "parameters": {
+                "regex": "(?=.*[0-9]).+"
+              },
+              "type": "pattern"
+            },
+            {
+              "deferred": false,
+              "errorMessage": "Minimaal 1 kleine letter",
+              "parameters": {
+                "regex": "(?=.*[a-z]).+"
+              },
+              "type": "pattern"
+            },
+            {
+              "deferred": false,
+              "errorMessage": "Minimaal 1 hoofdletter",
+              "parameters": {
+                "regex": "(?=.*[A-Z]).+"
+              },
+              "type": "pattern"
+            },
+            {
+              "errorMessage": "Vul een wachtwoord in",
+              "parameters": {},
+              "type": "required"
+            }
+          ],
+          "dtoFields": ["password"],
+          "name": "password",
+          "placeholder": "Wachtwoord",
+          "readOnly": false,
+          "title": "Kies een wachtwoord",
+          "tooltip": "&lt;strong&gt;Waar moet mijn wachtwoord aan voldoen?&lt;/strong&gt;&lt;p&gt;Jouw wachtwoord dient uit minstens 8 tekens te bestaan, waarvan minimaal 1 letter en 1 cijfer&lt;/p&gt;",
+          "type": "PASSWORD"
+        }
+      ],
+      "popUp": false,
+      "prefilled": false,
+      "submit": "/forms/mobileAppRegistrationForm/steps/mobile_registration_step_2/validation",
+      "title": "Profiel aanmaken"
+    },
+    {
+      "fields": [
+        {
+          "dtoFields": ["loyaltyInformation.cardNumber"],
+          "imageUrl": "/medias/sys_master/images/h57/h76/27090023874590/Loyaltycard1_231x77px/Loyaltycard1-231x77px.png",
+          "name": "loyaltyCardNumber",
+          "placeholder": "Vul het kaartnummer in",
+          "readOnly": false,
+          "type": "LOYALTY_CARD"
+        },
+        {
+          "defaultValue": "DIGITAL_LOYALTY",
+          "dtoFields": ["loyaltyInformation.loyaltyOptions"],
+          "name": "loyaltyOptions",
+          "readOnly": false,
+          "type": "RADIO",
+          "values": [
+            {
+              "label": "Maak je online kaart aan",
+              "name": "DIGITAL_LOYALTY"
+            },
+            {
+              "label": "Heb je een kaart gekregen in de winkel? Activeer hier",
+              "name": "PHYSICAL_LOYALTY"
+            },
+            {
+              "label": "Ik wil verder zonder kaart",
+              "name": "NO_LOYALTY"
+            }
+          ]
+        }
+      ],
+      "popUp": false,
+      "prefilled": false,
+      "submit": "/forms/mobileAppRegistrationForm/steps/mobile_registration_step_3/validation"
+    },
+    {
+      "fields": [
+        {
+          "constraints": [
+            {
+              "errorMessage": "Controleer een geslacht",
+              "parameters": {},
+              "type": "required"
+            }
+          ],
+          "defaultValue": "FEMALE",
+          "dtoFields": ["defaultAddress.gender"],
+          "name": "gender",
+          "readOnly": false,
+          "title": "Hoe mogen we je noemen?",
+          "tooltip": "&lt;p&gt;&lt;strong&gt;Waarom willen jullie mijn aanhef weten?&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We gebruiken je aanhef om je op de juiste manier aan te kunnen spreken en om te zorgen dat je aanbiedingen krijgt die bij je passen&lt;/p&gt;",
+          "type": "RADIO",
+          "values": [
+            {
+              "label": "Mevrouw",
+              "name": "FEMALE"
+            },
+            {
+              "label": "Meneer",
+              "name": "MALE"
+            }
+          ]
+        },
+        {
+          "constraints": [
+            {
+              "errorMessage": "Je voornaam is een verplicht veld",
+              "parameters": {},
+              "type": "required"
+            },
+            {
+              "errorMessage": "Je voornaam mag uit maximaal 50 tekens bestaan",
+              "parameters": {
+                "max": 50,
+                "min": 1
+              },
+              "type": "length"
+            },
+            {
+              "errorMessage": "Je voornaam bevat ongeldige karakters",
+              "parameters": {
+                "flags": ["CASE_INSENSITIVE", "UNICODE_CASE"],
+                "regex": "^[ \\p{L}'-]*[\\p{L}]*[ ]*$"
+              },
+              "type": "pattern"
+            }
+          ],
+          "dtoFields": ["firstName", "defaultAddress.firstName"],
+          "name": "firstName",
+          "placeholder": "Voornaam",
+          "readOnly": false,
+          "type": "TEXT"
+        },
+        {
+          "constraints": [
+            {
+              "errorMessage": "Veld bevat ongeldige karakters",
+              "parameters": {
+                "flags": ["UNICODE_CASE"],
+                "regex": "^[\\p{L}0-9\\-\\s',.]*$"
+              },
+              "type": "pattern"
+            }
+          ],
+          "dtoFields": ["middleName", "defaultAddress.middleName"],
+          "name": "middleName",
+          "placeholder": "Tussenvoegsel",
+          "readOnly": false,
+          "type": "TEXT"
+        },
+        {
+          "constraints": [
+            {
+              "errorMessage": "Je achternaam is een verplicht veld",
+              "parameters": {},
+              "type": "required"
+            },
+            {
+              "errorMessage": "Je achternaam mag uit maximaal 50 tekens bestaan",
+              "parameters": {
+                "max": 50,
+                "min": 1
+              },
+              "type": "length"
+            },
+            {
+              "errorMessage": "Je achternaam bevat ongeldige karakters",
+              "parameters": {
+                "flags": ["CASE_INSENSITIVE", "UNICODE_CASE"],
+                "regex": "^[ \\p{L}'-]*[\\p{L}]*[ ]*$"
+              },
+              "type": "pattern"
+            }
+          ],
+          "dtoFields": ["lastName", "defaultAddress.lastName"],
+          "name": "lastName",
+          "placeholder": "Achternaam",
+          "readOnly": false,
+          "type": "TEXT"
+        },
+        {
+          "constraints": [
+            {
+              "errorMessage": "Controleer je geboortedatum",
+              "parameters": {
+                "min": 0
+              },
+              "type": "ageVerification"
+            },
+            {
+              "errorMessage": "Controleer je geboortedatum",
+              "parameters": {},
+              "type": "required"
+            }
+          ],
+          "dtoFields": [
+            "defaultAddress.dateOfBirth",
+            "personalInformation.dateOfBirth"
+          ],
+          "name": "dateOfBirth",
+          "placeholder": "DD-MM-YYYY",
+          "readOnly": false,
+          "title": "<strong>Wanneer ben je jarig?</strong>",
+          "tooltip": "&lt;strong&gt;Waarom willen jullie mijn geboortedatum weten?&lt;/strong&gt;&lt;p&gt;We gebruiken je geboortedatum om je leeftijd te controleren. Soms is dit wettelijk nodig. In sommige gevallen gebruiken we je geboortedatum om je aanbiedingen en nieuws passend bij je leeftijd aan te bieden.&lt;/p&gt;",
+          "type": "DATE"
+        },
+        {
+          "defaultValue": "false",
+          "dtoFields": ["preferencesInformation.newsletter"],
+          "label": "Ja, ik wil per e-mail aanbiedingen en acties ontvangen waarmee tot nieuwsbrief tot 130 eur kan besparen!",
+          "name": "newsletter",
+          "readOnly": false,
+          "title": "Kruidvat nieuwsbrief",
+          "type": "TOGGLER"
+        },
+        {
+          "defaultValue": "false",
+          "label": "Ja, ik wil per e-mail exclusieve Clubacties ontvangen.",
+          "name": "offersFrequencyToggler",
+          "readOnly": false,
+          "title": "Exclusieve Clubacties E-Mail",
+          "type": "TOGGLER",
+          "whenDefined": [
+            "loyaltyOptions.PHYSICAL_LOYALTY",
+            "loyaltyOptions.DIGITAL_LOYALTY"
+          ]
+        },
+        {
+          "constraints": [
+            {
+              "deferred": false,
+              "errorMessage": "Gelieve de algemene voorwaarden te accepteren om verder te kunnen gaan.",
+              "parameters": {},
+              "type": "assertTrue"
+            }
+          ],
+          "defaultValue": "false",
+          "dtoFields": [
+            "gdprServiceInformation.termsCheck",
+            "loyaltyEnrollment.termsCheck",
+            "termsCheck",
+            "gdprServiceInformation.privacyPolicyAccepted",
+            "gdprServiceInformation.marketingCommAccepted"
+          ],
+          "label": "Door deze aan te vinden bevestig dat je op de hoogte bent en akkoord gaat met onze <a class=\"text--no-decoration text--secondary\" href=\"/pop-up/registrationTermsAndConditions\" target=\"_blank\">algemene voorwaarden</a>.",
+          "name": "termsCheck",
+          "readOnly": false,
+          "type": "CHECKBOX",
+          "whenDefined": [
+            "loyaltyOptions.PHYSICAL_LOYALTY",
+            "loyaltyOptions.DIGITAL_LOYALTY"
+          ]
+        },
+        {
+          "defaultValue": "false",
+          "dtoFields": [
+            "gdprServiceInformation.termsCheck",
+            "termsCheck",
+            "gdprServiceInformation.marketingCommAccepted"
+          ],
+          "name": "termsCheck_non_loyalty",
+          "readOnly": false,
+          "type": "HIDDEN",
+          "whenDefined": ["loyaltyOptions.NO_LOYALTY"]
+        },
+        {
+          "defaultValue": "true",
+          "dtoFields": [
+            "gdprServiceInformation.privacyPolicyAccepted",
+            "privacyPolicyAccepted"
+          ],
+          "name": "privacyPolicyAccepted",
+          "readOnly": false,
+          "type": "HIDDEN",
+          "whenDefined": ["loyaltyOptions.NO_LOYALTY"]
+        },
+        {
+          "defaultValue": "FLEXIBLE",
+          "dtoFields": [
+            "preferencesInformation.receiveOffers",
+            "loyaltyEnrollment.receiveOffers",
+            "receiveOffers"
+          ],
+          "name": "offersFrequency",
+          "readOnly": false,
+          "type": "HIDDEN",
+          "values": [
+            {
+              "label": "Ja, ik wil speciale Clubacties ontvangen",
+              "name": "FLEXIBLE"
+            }
+          ],
+          "whenDefined": ["offersFrequencyToggler.true"]
+        },
+        {
+          "defaultValue": "true",
+          "dtoFields": ["defaultAddress.shippingAddress"],
+          "name": "shippingAddress",
+          "readOnly": false,
+          "type": "HIDDEN"
+        },
+        {
+          "defaultValue": "true",
+          "dtoFields": ["defaultAddress.contactAddress"],
+          "name": "contactAddress",
+          "readOnly": false,
+          "type": "HIDDEN"
+        }
+      ],
+      "popUp": false,
+      "prefilled": false,
+      "submit": "/forms/mobileAppRegistrationForm/steps/mobile_registration_step_4/validation",
+      "title": "Om je kaart te activeren hebben we de volgende gegevens van je nodig"
+    }
+  ],
+  "submitMethod": "POST",
+  "successRedirectLink": "/my-account"
+}

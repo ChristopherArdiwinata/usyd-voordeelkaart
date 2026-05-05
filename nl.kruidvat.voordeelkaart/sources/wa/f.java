@@ -1,0 +1,48 @@
+package wa;
+
+import android.os.Build;
+import com.adyen.threeds2.R;
+import kotlin.Metadata;
+import kotlin.jvm.internal.s;
+import ra.x;
+import va.NetworkState;
+import za.i0;
+
+/* JADX INFO: compiled from: ContraintControllers.kt */
+/* JADX INFO: loaded from: classes3.dex */
+@Metadata(d1 = {"\u0000*\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0005\n\u0002\u0010\b\n\u0002\b\u0006\u0018\u00002\b\u0012\u0004\u0012\u00020\u00020\u0001B\u0015\u0012\f\u0010\u0004\u001a\b\u0012\u0004\u0012\u00020\u00020\u0003¢\u0006\u0004\b\u0005\u0010\u0006J\u0017\u0010\n\u001a\u00020\t2\u0006\u0010\b\u001a\u00020\u0007H\u0016¢\u0006\u0004\b\n\u0010\u000bJ\u0017\u0010\r\u001a\u00020\t2\u0006\u0010\f\u001a\u00020\u0002H\u0014¢\u0006\u0004\b\r\u0010\u000eR\u001a\u0010\u0014\u001a\u00020\u000f8\u0014X\u0094D¢\u0006\f\n\u0004\b\u0010\u0010\u0011\u001a\u0004\b\u0012\u0010\u0013¨\u0006\u0015"}, d2 = {"Lwa/f;", "Lwa/b;", "Lva/h;", "Lxa/h;", "tracker", "<init>", "(Lxa/h;)V", "Lza/i0;", "workSpec", "", "c", "(Lza/i0;)Z", "value", "g", "(Lva/h;)Z", "", "b", "I", "e", "()I", "reason", "work-runtime_release"}, k = 1, mv = {2, 1, 0}, xi = R.styleable.AppCompatTheme_checkboxStyle)
+public final class f extends b<NetworkState> {
+
+    /* JADX INFO: renamed from: b, reason: collision with root package name and from kotlin metadata */
+    private final int reason;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public f(xa.h<NetworkState> tracker) {
+        super(tracker);
+        s.i(tracker, "tracker");
+        this.reason = 7;
+    }
+
+    @Override // wa.e
+    public boolean c(i0 workSpec) {
+        s.i(workSpec, "workSpec");
+        return workSpec.constraints.getRequiredNetworkType() == x.CONNECTED;
+    }
+
+    @Override // wa.b
+    /* JADX INFO: renamed from: e, reason: from getter */
+    protected int getReason() {
+        return this.reason;
+    }
+
+    /* JADX INFO: Access modifiers changed from: protected */
+    @Override // wa.b
+    /* JADX INFO: renamed from: g, reason: merged with bridge method [inline-methods] */
+    public boolean f(NetworkState value) {
+        s.i(value, "value");
+        if (value.getIsBlocked() || !value.getIsConnected()) {
+            return true;
+        }
+        return Build.VERSION.SDK_INT >= 26 && !value.getIsValidated();
+    }
+}

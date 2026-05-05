@@ -1,0 +1,15 @@
+{
+  "backgroundColor": "#1100ff",
+  "gandalfPages": [
+    {
+      "pageId": "page_419012489",
+      "foregroundColor": "#ff0000",
+      "name": "homepage",
+      "title": "homepage title",
+      "schedule": true,
+      "scheduleEnd": "2025-09-30T10:22:00+02:00",
+      "scheduleStart": "2025-09-01T10:22:00+02:00",
+      "urlLink": "https://d669yr1v9n7pv19o32g4z4k.blob.core.windows.net/mobile/gandalf/mcz/s1/homepage/gandalf-homepage-mcz-s1-cs_CZ.json"
+    }
+  ]
+}

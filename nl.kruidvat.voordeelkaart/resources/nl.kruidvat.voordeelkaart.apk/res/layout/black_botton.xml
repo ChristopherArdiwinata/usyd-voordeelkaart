@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/borders_black_nightday"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <RelativeLayout
+            android:id="@+id/buttonContainer"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_centerInParent="true">
+            <nl.kruidvat.customer.ui.view.ButtonTextView
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="@color/backgroundWhite"
+                android:gravity="center_vertical"
+                android:id="@+id/buttonTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_toLeftOf="@+id/cardImage"
+                android:layout_centerVertical="true"
+                android:textAllCaps="false"
+                android:fontFamily="@font/kruidvat_regular"
+                android:paddingStart="16dp"/>
+            <ImageView
+                android:id="@+id/cardImage"
+                android:visibility="visible"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="0x7f07026b"
+                android:layout_alignParentRight="true"
+                android:layout_centerVertical="true"
+                android:layout_marginEnd="8dp"
+                app:tint="@color/backgroundWhite"/>
+        </RelativeLayout>
+    </RelativeLayout>
+</RelativeLayout>

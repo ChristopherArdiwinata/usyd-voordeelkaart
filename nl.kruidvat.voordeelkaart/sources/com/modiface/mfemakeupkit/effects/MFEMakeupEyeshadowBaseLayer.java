@@ -1,0 +1,5 @@
+package com.modiface.mfemakeupkit.effects;
+
+/* JADX INFO: loaded from: classes4.dex */
+public interface MFEMakeupEyeshadowBaseLayer {
+}

@@ -1,0 +1,17 @@
+package f5;
+
+import com.adyen.threeds2.R;
+import kotlin.Metadata;
+
+/* JADX INFO: compiled from: Key.android.kt */
+/* JADX INFO: loaded from: classes.dex */
+@Metadata(d1 = {"\u0000\u000e\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0005\u001a\u0015\u0010\u0003\u001a\u00020\u00022\u0006\u0010\u0001\u001a\u00020\u0000¢\u0006\u0004\b\u0003\u0010\u0004\"\u0015\u0010\u0001\u001a\u00020\u0000*\u00020\u00028F¢\u0006\u0006\u001a\u0004\b\u0005\u0010\u0006¨\u0006\u0007"}, d2 = {"", "nativeKeyCode", "Lf5/a;", "a", "(I)J", "b", "(J)I", "ui"}, k = 2, mv = {2, 0, 0}, xi = R.styleable.AppCompatTheme_checkboxStyle)
+public final class i {
+    public static final long a(int i11) {
+        return a.F((((long) i11) << 32) | (((long) 0) & 4294967295L));
+    }
+
+    public static final int b(long j11) {
+        return (int) (j11 >> 32);
+    }
+}

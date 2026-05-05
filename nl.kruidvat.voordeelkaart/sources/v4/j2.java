@@ -1,0 +1,12 @@
+package v4;
+
+import android.graphics.ColorSpace;
+import java.util.function.DoubleUnaryOperator;
+
+/* JADX INFO: compiled from: R8$$SyntheticClass */
+/* JADX INFO: loaded from: classes.dex */
+public final /* synthetic */ class j2 {
+    public static /* synthetic */ ColorSpace.Rgb a(String str, float[] fArr, float[] fArr2, DoubleUnaryOperator doubleUnaryOperator, DoubleUnaryOperator doubleUnaryOperator2, float f11, float f12) {
+        return new ColorSpace.Rgb(str, fArr, fArr2, doubleUnaryOperator, doubleUnaryOperator2, f11, f12);
+    }
+}

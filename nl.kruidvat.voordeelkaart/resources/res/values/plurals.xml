@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="GANDALF_KV_accessibility_product_quantity">
+        <item quantity="one">%d item in cart</item>
+        <item quantity="other">%d items in cart</item>
+    </plurals>
+    <plurals name="GANDALF_KV_offers_remaining_days">
+        <item quantity="one">Nog %d dag actief</item>
+        <item quantity="other">Nog %d dagen actief</item>
+    </plurals>
+    <plurals name="GANDALF_KV_offers_remaining_hours">
+        <item quantity="one">Nog %d uur actief</item>
+        <item quantity="other">Nog %d uur actief</item>
+    </plurals>
+    <plurals name="accessibility_product_quantity">
+        <item quantity="one">Er zit %d van dit product in je winkelmandje</item>
+        <item quantity="other">Er zitten %d van deze producten in je winkelmandje</item>
+    </plurals>
+    <plurals name="accessibility_tab_cart_products">
+        <item quantity="one">%d product added</item>
+        <item quantity="other">%d products added</item>
+    </plurals>
+    <plurals name="personal_offers_remaining_days">
+        <item quantity="one">Nog %d dag actief</item>
+        <item quantity="other">Nog %d dagen actief</item>
+    </plurals>
+    <plurals name="personal_offers_remaining_hours">
+        <item quantity="one">Nog %d uur actief</item>
+        <item quantity="other">Nog %d uur actief</item>
+    </plurals>
+    <plurals name="plp_products_counter_header">
+        <item quantity="one">%d product</item>
+        <item quantity="other">%d producten</item>
+    </plurals>
+</resources>

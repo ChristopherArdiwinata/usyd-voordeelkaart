@@ -1,0 +1,181 @@
+{
+  "id": "mobileAppCheckoutIncompleteDeliveryAddressForm",
+  "steps": [
+    {
+      "fields": [
+        {
+          "constraints": [
+            {
+              "errorMessage": "Je postcode is een verplicht veld",
+              "parameters": {},
+              "type": "required"
+            },
+            {
+              "errorMessage": "Je postcode bevat ongeldige karakters",
+              "parameters": {
+                "fieldCompare": "defaultAddress.country.isocode",
+                "flags": ["UNICODE_CASE"],
+                "regex": "^[0-9a-zA-Z\\s]+$",
+                "valuesCompare": {
+                  "entry": [
+                    {
+                      "key": "NL",
+                      "value": "^[0-9]{4}\\s{0,1}[a-zA-Z]{2}$"
+                    },
+                    {
+                      "key": "BE",
+                      "value": "^[0-9]{4}$"
+                    }
+                  ]
+                }
+              },
+              "type": "pattern"
+            }
+          ],
+          "dtoFields": ["postalCode", "defaultAddress.postalCode"],
+          "label": "Postcode",
+          "name": "postalCode",
+          "placeholder": "Postcode",
+          "readOnly": false,
+          "tooltip": "&lt;strong&gt;Waarom willen jullie mijn adres weten?&lt;/strong&gt;&lt;p&gt;We gebruiken je adres om te zorgen dat je we je bestelling op de juiste locatie bezorgen. En in sommige gevallen voor aanbiedingen en nieuws op jou afgestemd&lt;/p&gt;",
+          "type": "TEXT"
+        },
+        {
+          "constraints": [
+            {
+              "errorMessage": "Je huisnummer is een verplicht veld",
+              "parameters": {},
+              "type": "required"
+            },
+            {
+              "errorMessage": "Controleer alsjeblieft je huisnummer",
+              "parameters": {
+                "fieldCompare": "defaultAddress.country.isocode",
+                "flags": ["UNICODE_CASE"],
+                "regex": "^[\\p{L}0-9\\s]{1,5}$",
+                "valuesCompare": {
+                  "entry": [
+                    {
+                      "key": "NL",
+                      "value": "^[0-9]*$"
+                    },
+                    {
+                      "key": "BE",
+                      "value": "^[0-9]*$"
+                    }
+                  ]
+                }
+              },
+              "type": "pattern"
+            }
+          ],
+          "dtoFields": ["line2", "defaultAddress.line2"],
+          "label": "Huisnummer",
+          "name": "line2",
+          "placeholder": "Huisnummer",
+          "readOnly": false,
+          "tooltip": "&lt;strong&gt;Huisnummer&lt;/strong&gt;&lt;p&gt;We gebruiken je adres om te zorgen dat je we je bestelling op de juiste locatie bezorgen. En in sommige gevallen voor aanbiedingen en nieuws op jou afgestemd.&lt;/p&gt;",
+          "type": "TEXT"
+        },
+        {
+          "constraints": [
+            {
+              "errorMessage": "Toevoeging mag niet uit meer dan 10 tekens bestaan",
+              "parameters": {
+                "max": 10,
+                "min": 0
+              },
+              "type": "length"
+            },
+            {
+              "errorMessage": "Controleer alsjeblieft je huisnummer toevoeging",
+              "parameters": {
+                "flags": ["UNICODE_CASE"],
+                "regex": "^[\\p{L}0-9\\-\\s',.]*$"
+              },
+              "type": "pattern"
+            }
+          ],
+          "dtoFields": ["pobox", "defaultAddress.pobox"],
+          "label": "Toevoeging",
+          "name": "pobox",
+          "placeholder": "Toevoeging",
+          "readOnly": false,
+          "type": "TEXT"
+        },
+        {
+          "constraints": [
+            {
+              "errorMessage": "Je straatnaam is een verplicht veld",
+              "parameters": {},
+              "type": "required"
+            },
+            {
+              "errorMessage": "Je straatnaam bevat ongeldige karakters",
+              "parameters": {
+                "flags": ["UNICODE_CASE"],
+                "regex": "^[\\p{L}0-9\\-\\s',.]*$"
+              },
+              "type": "pattern"
+            }
+          ],
+          "dtoFields": ["line1", "defaultAddress.line1"],
+          "label": "Straat",
+          "name": "line1",
+          "placeholder": "Straat",
+          "readOnly": false,
+          "type": "TEXT"
+        },
+        {
+          "constraints": [
+            {
+              "errorMessage": "Je woonplaats is een verplicht veld",
+              "parameters": {},
+              "type": "required"
+            },
+            {
+              "errorMessage": "Je woonplaats bevat ongeldige karakters",
+              "parameters": {
+                "flags": ["UNICODE_CASE"],
+                "regex": "^[\\p{L}0-9\\-\\s',.]*$"
+              },
+              "type": "pattern"
+            }
+          ],
+          "dtoFields": ["town", "defaultAddress.town"],
+          "label": "Woonplaats",
+          "name": "town",
+          "placeholder": "Woonplaats",
+          "readOnly": false,
+          "type": "TEXT"
+        },
+        {
+          "defaultValue": "NL",
+          "dtoFields": [
+            "deliveryCountry.isocode",
+            "defaultAddress.country.isocode"
+          ],
+          "label": "Land",
+          "name": "country",
+          "readOnly": false,
+          "type": "HIDDEN"
+        },
+        {
+          "defaultValue": "true",
+          "dtoFields": ["defaultAddress.contactAddress"],
+          "label": "Contact adres vlag",
+          "name": "contactAddress",
+          "readOnly": false,
+          "type": "HIDDEN"
+        }
+      ],
+      "popUp": false,
+      "prefilled": false,
+      "submit": "/forms/personalInformationForm/steps/step_personalinfo/validation",
+      "title": "Maak je profiel volledig",
+      "subtitle": "Om een bestelling te kunnen plaatsen moet je je profiel verder aanvullen. Bezorging is alleen mogelijk voor een adres in Nederland."
+    }
+  ],
+  "submit": "/users/current",
+  "submitMethod": "PATCH"
+}

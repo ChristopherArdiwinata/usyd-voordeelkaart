@@ -1,0 +1,17 @@
+package xs;
+
+import android.content.Context;
+import androidx.annotation.NonNull;
+
+/* JADX INFO: compiled from: com.google.android.play:review@@2.0.2 */
+/* JADX INFO: loaded from: classes4.dex */
+public class c {
+    @NonNull
+    public static b a(@NonNull Context context) {
+        Context applicationContext = context.getApplicationContext();
+        if (applicationContext != null) {
+            context = applicationContext;
+        }
+        return new g(new l(context));
+    }
+}

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/colorsNeutral0000"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <androidx.compose.ui.platform.ComposeView
+            android:id="@+id/composeView"
+            android:background="#ffffff"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"/>
+        <ProgressBar
+            android:layout_gravity="center"
+            android:id="@+id/progress"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:indeterminate="true"
+            style="?android:attr/progressBarStyle"/>
+    </FrameLayout>
+    <TextView
+        android:textSize="17sp"
+        android:textColor="@color/backgroundWhite"
+        android:gravity="start|center_vertical"
+        android:layout_gravity="bottom"
+        android:id="@+id/snackbarAddToCart"
+        android:background="#ee458b00"
+        android:padding="16dp"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="100dp"
+        android:text="@string/items_added_to_cart"
+        android:drawablePadding="16dp"
+        android:textAllCaps="false"
+        android:fontFamily="@font/kruidvat_regular"
+        app:drawableEndCompat="@drawable/icon_close"
+        app:drawableStartCompat="0x7f070204"
+        app:drawableTint="@color/backgroundWhite"/>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,74 @@
+package com.ovolab.asw.consumer2.network.model;
+
+import android.os.Parcel;
+import android.os.Parcelable;
+import androidx.annotation.Keep;
+import com.adyen.threeds2.R;
+import kotlin.Metadata;
+import kotlin.jvm.internal.s;
+import r30.a;
+import r30.b;
+
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: Price.kt */
+/* JADX INFO: loaded from: classes5.dex */
+@Keep
+@Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0007\b\u0087\u0081\u0002\u0018\u00002\u00020\u00012\b\u0012\u0004\u0012\u00020\u00000\u0002B\t\b\u0002¢\u0006\u0004\b\u0003\u0010\u0004J\u001d\u0010\n\u001a\u00020\t2\u0006\u0010\u0006\u001a\u00020\u00052\u0006\u0010\b\u001a\u00020\u0007¢\u0006\u0004\b\n\u0010\u000bJ\r\u0010\f\u001a\u00020\u0007¢\u0006\u0004\b\f\u0010\rj\u0002\b\u000ej\u0002\b\u000f¨\u0006\u0010"}, d2 = {"Lcom/ovolab/asw/consumer2/network/model/PriceType;", "Landroid/os/Parcelable;", "", "<init>", "(Ljava/lang/String;I)V", "Landroid/os/Parcel;", "dest", "", "flags", "Ll30/j0;", "writeToParcel", "(Landroid/os/Parcel;I)V", "describeContents", "()I", "BUY", "FROM", "network_appRelease"}, k = 1, mv = {2, 1, 0}, xi = R.styleable.AppCompatTheme_checkboxStyle)
+public final class PriceType implements Parcelable {
+    private static final /* synthetic */ a $ENTRIES;
+    private static final /* synthetic */ PriceType[] $VALUES;
+    public static final Parcelable.Creator<PriceType> CREATOR;
+    public static final PriceType BUY = new PriceType("BUY", 0);
+    public static final PriceType FROM = new PriceType("FROM", 1);
+
+    private static final /* synthetic */ PriceType[] $values() {
+        return new PriceType[]{BUY, FROM};
+    }
+
+    static {
+        PriceType[] priceTypeArr$values = $values();
+        $VALUES = priceTypeArr$values;
+        $ENTRIES = b.a(priceTypeArr$values);
+        CREATOR = new Parcelable.Creator<PriceType>() { // from class: com.ovolab.asw.consumer2.network.model.PriceType.Creator
+            /* JADX WARN: Can't rename method to resolve collision */
+            @Override // android.os.Parcelable.Creator
+            public final PriceType createFromParcel(Parcel parcel) {
+                s.i(parcel, "parcel");
+                return PriceType.valueOf(parcel.readString());
+            }
+
+            /* JADX WARN: Can't rename method to resolve collision */
+            @Override // android.os.Parcelable.Creator
+            public final PriceType[] newArray(int i11) {
+                return new PriceType[i11];
+            }
+        };
+    }
+
+    private PriceType(String str, int i11) {
+    }
+
+    public static a<PriceType> getEntries() {
+        return $ENTRIES;
+    }
+
+    public static PriceType valueOf(String str) {
+        return (PriceType) Enum.valueOf(PriceType.class, str);
+    }
+
+    public static PriceType[] values() {
+        return (PriceType[]) $VALUES.clone();
+    }
+
+    @Override // android.os.Parcelable
+    public final int describeContents() {
+        return 0;
+    }
+
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel dest, int flags) {
+        s.i(dest, "dest");
+        dest.writeString(name());
+    }
+}

@@ -1,0 +1,157 @@
+package cr;
+
+/* JADX INFO: compiled from: com.google.mlkit:vision-common@@17.3.0 */
+/* JADX INFO: loaded from: classes4.dex */
+public final class m6 implements hv.a {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public static final hv.a f22237a = new m6();
+
+    private m6() {
+    }
+
+    @Override // hv.a
+    public final void a(hv.b bVar) {
+        bVar.a(h8.class, t3.f22407a);
+        bVar.a(ma.class, b6.f21894a);
+        bVar.a(i8.class, u3.f22483a);
+        bVar.a(m8.class, w3.f22565a);
+        bVar.a(k8.class, v3.f22522a);
+        bVar.a(l8.class, x3.f22626a);
+        bVar.a(g7.class, v2.f22516a);
+        bVar.a(f7.class, u2.f22477a);
+        bVar.a(v7.class, m3.f22218a);
+        bVar.a(fa.class, t5.f22465a);
+        bVar.a(e7.class, t2.f22404a);
+        bVar.a(d7.class, s2.f22381a);
+        bVar.a(v8.class, j4.f22104a);
+        bVar.a(gb.class, g3.f22017a);
+        bVar.a(s7.class, j3.f22099a);
+        bVar.a(p7.class, f3.f21984a);
+        bVar.a(w8.class, k4.f22157a);
+        bVar.a(ca.class, q5.f22351a);
+        bVar.a(da.class, r5.f22369a);
+        bVar.a(ba.class, p5.f22327a);
+        bVar.a(q8.class, d4.f21945a);
+        bVar.a(fb.class, b2.f21884a);
+        bVar.a(r8.class, e4.f21967a);
+        bVar.a(e9.class, s4.f22386a);
+        bVar.a(h9.class, v4.f22532a);
+        bVar.a(g9.class, u4.f22491a);
+        bVar.a(f9.class, t4.f22459a);
+        bVar.a(r9.class, e5.f21969a);
+        bVar.a(s9.class, f5.f21991a);
+        bVar.a(u9.class, i5.f22081a);
+        bVar.a(t9.class, h5.f22056a);
+        bVar.a(p8.class, c4.f21924a);
+        bVar.a(v9.class, j5.f22111a);
+        bVar.a(w9.class, k5.f22159a);
+        bVar.a(x9.class, l5.f22196a);
+        bVar.a(y9.class, m5.f22233a);
+        bVar.a(aa.class, n5.f22271a);
+        bVar.a(z9.class, o5.f22303a);
+        bVar.a(q9.class, a5.f21867a);
+        bVar.a(c8.class, r3.f22362a);
+        bVar.a(o9.class, c5.f21929a);
+        bVar.a(n9.class, b5.f21891a);
+        bVar.a(p9.class, d5.f21951a);
+        bVar.a(ea.class, s5.f22389a);
+        bVar.a(sa.class, i6.f22087a);
+        bVar.a(s6.class, h2.f22041a);
+        bVar.a(q6.class, f2.f21981a);
+        bVar.a(p6.class, e2.f21961a);
+        bVar.a(r6.class, g2.f22013a);
+        bVar.a(u6.class, j2.f22095a);
+        bVar.a(t6.class, i2.f22072a);
+        bVar.a(v6.class, k2.f22149a);
+        bVar.a(w6.class, l2.f22186a);
+        bVar.a(x6.class, m2.f22214a);
+        bVar.a(y6.class, n2.f22259a);
+        bVar.a(z6.class, o2.f22288a);
+        bVar.a(s0.class, x1.f22613a);
+        bVar.a(u0.class, z1.f22672a);
+        bVar.a(t0.class, y1.f22644a);
+        bVar.a(a8.class, p3.f22321a);
+        bVar.a(h7.class, w2.f22561a);
+        bVar.a(s.class, w0.f22551a);
+        bVar.a(r.class, x0.f22608a);
+        bVar.a(n7.class, c3.f21917a);
+        bVar.a(u.class, y0.f22640a);
+        bVar.a(t.class, z0.f22666a);
+        bVar.a(a0.class, f1.f21977a);
+        bVar.a(z.class, g1.f22006a);
+        bVar.a(w.class, a1.f21851a);
+        bVar.a(v.class, b1.f21876a);
+        bVar.a(h0.class, l1.f22182a);
+        bVar.a(g0.class, m1.f22209a);
+        bVar.a(l0.class, p1.f22312a);
+        bVar.a(k0.class, q1.f22330a);
+        bVar.a(r0.class, v1.f22512a);
+        bVar.a(q0.class, w1.f22555a);
+        bVar.a(n0.class, r1.f22355a);
+        bVar.a(m0.class, s1.f22376a);
+        bVar.a(p0.class, t1.f22400a);
+        bVar.a(o0.class, u1.f22472a);
+        bVar.a(ab.class, w5.f22573a);
+        bVar.a(ta.class, x2.f22615a);
+        bVar.a(xa.class, b4.f21888a);
+        bVar.a(wa.class, a4.f21862a);
+        bVar.a(ua.class, h3.f22045a);
+        bVar.a(za.class, v5.f22536a);
+        bVar.a(ya.class, u5.f22497a);
+        bVar.a(bb.class, x5.f22635a);
+        bVar.a(va.class, n3.f22263a);
+        bVar.a(eb.class, k6.f22165a);
+        bVar.a(db.class, l6.f22200a);
+        bVar.a(cb.class, j6.f22118a);
+        bVar.a(ga.class, y5.f22659a);
+        bVar.a(z7.class, o3.f22292a);
+        bVar.a(d8.class, s3.f22384a);
+        bVar.a(o6.class, c2.f21910a);
+        bVar.a(t7.class, k3.f22153a);
+        bVar.a(b8.class, q3.f22341a);
+        bVar.a(o7.class, d3.f21941a);
+        bVar.a(k7.class, z2.f22677a);
+        bVar.a(l7.class, a3.f21860a);
+        bVar.a(j7.class, y2.f22650a);
+        bVar.a(m7.class, b3.f21886a);
+        bVar.a(o8.class, z3.f22680a);
+        bVar.a(n8.class, y3.f22652a);
+        bVar.a(q.class, v0.f22504a);
+        bVar.a(pa.class, e6.f21972a);
+        bVar.a(ra.class, g6.f22026a);
+        bVar.a(qa.class, f6.f21998a);
+        bVar.a(n6.class, a2.f21855a);
+        bVar.a(c7.class, r2.f22359a);
+        bVar.a(b7.class, q2.f22336a);
+        bVar.a(a7.class, p2.f22316a);
+        bVar.a(s8.class, g4.f22024a);
+        bVar.a(u8.class, i4.f22078a);
+        bVar.a(t8.class, h4.f22053a);
+        bVar.a(y.class, d1.f21937a);
+        bVar.a(x.class, e1.f21957a);
+        bVar.a(x8.class, l4.f22193a);
+        bVar.a(a9.class, o4.f22300a);
+        bVar.a(y8.class, m4.f22229a);
+        bVar.a(z8.class, n4.f22266a);
+        bVar.a(d0.class, h1.f22037a);
+        bVar.a(c0.class, i1.f22067a);
+        bVar.a(ia.class, a6.f21872a);
+        bVar.a(ha.class, z5.f22685a);
+        bVar.a(na.class, c6.f21931a);
+        bVar.a(oa.class, d6.f21953a);
+        bVar.a(i9.class, w4.f22570a);
+        bVar.a(m9.class, z4.f22683a);
+        bVar.a(j9.class, x4.f22631a);
+        bVar.a(l9.class, y4.f22655a);
+        bVar.a(j0.class, n1.f22255a);
+        bVar.a(i0.class, o1.f22283a);
+        bVar.a(u7.class, l3.f22190a);
+        bVar.a(q7.class, i3.f22076a);
+        bVar.a(b9.class, p4.f22325a);
+        bVar.a(d9.class, r4.f22366a);
+        bVar.a(c9.class, q4.f22345a);
+        bVar.a(f0.class, j1.f22091a);
+        bVar.a(e0.class, k1.f22145a);
+    }
+}

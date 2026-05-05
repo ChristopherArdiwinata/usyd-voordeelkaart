@@ -1,0 +1,99 @@
+{
+  "id": "formOvoEditChild",
+  "steps": [
+	{
+	  "fields": [
+		{
+		  "constraints": [
+			{
+			  "errorMessage": "Controleer je geboortedatum",
+			  "parameters": {},
+			  "type": "required"
+			},
+			{
+			  "errorMessage": "Controleer je geboortedatum",
+			  "parameters": {
+				"min": 0
+			  },
+			  "type": "ageVerification"
+			}
+		  ],
+		  "dtoFields": ["dateOfBirth"],
+		  "label": "Geboortedatum",
+		  "name": "dateOfBirth",
+		  "placeholder": "DD-MM-YYYY",
+		  "readOnly": false,
+		  "title": "De uitgerekende datum/ geboortedag van je kindje:",
+		  "tooltip": "&lt;strong&gt;Waarom willen jullie mijn geboortedatum weten?&lt;/strong&gt;&lt;p&gt;We gebruiken je geboortedatum om je leeftijd te controleren. Soms is dit wettelijk nodig. In sommige gevallen gebruiken we je geboortedatum om je aanbiedingen en nieuws passend bij je leeftijd aan te bieden.&lt;/p&gt;",
+		  "type": "DATE"
+		},
+		{
+		  "constraints": [
+			{
+			  "errorMessage": "Controleer een geslacht",
+			  "parameters": {
+
+			  },
+			  "type": "required"
+			}
+		  ],
+		  "defaultValue": "FEMALE",
+		  "dtoFields": ["gender"],
+		  "name": "gender",
+		  "readOnly": false,
+		  "tooltip": "&lt;strong&gt;Waarom willen jullie mijn aanhef weten?&lt;/strong&gt;&lt;p&gt;We gebruiken je aanhef om je op de juiste manier aan te kunnen spreken en om te zorgen dat je aanbiedingen krijgt die bij je passen&lt;/p&gt;",
+		  "type": "RADIO",
+		  "values": [
+			{
+			  "label": "Meisje",
+			  "name": "FEMALE"
+			},
+			{
+			  "label": "Jongen",
+			  "name": "MALE"
+			}
+		  ]
+		},
+		{
+		  "constraints": [
+			{
+			  "errorMessage": "Je voornaam is een verplicht veld",
+			  "parameters": {
+
+			  },
+			  "type": "required"
+			},
+			{
+			  "errorMessage": "Je voornaam bevat ongeldige karakters",
+			  "parameters": {
+				"flags": [
+				  "CASE_INSENSITIVE",
+				  "UNICODE_CASE"
+				],
+				"regex": "^[ \\p{L}'-]*[\\p{L}][ ]*$"
+			  },
+			  "type": "pattern"
+			},
+			{
+			  "errorMessage": "Je voornaam mag uit maximaal 50 tekens bestaan",
+			  "parameters": {
+				"max": 50,
+				"min": 1
+			  },
+			  "type": "length"
+			}
+		  ],
+		  "dtoFields": ["firstName"],
+		  "label": "Voornaam",
+		  "name": "firstName",
+		  "placeholder": "Voornaam",
+		  "readOnly": false,
+		  "type": "TEXT"
+		}
+	  ],
+	  "popUp": false,
+	  "prefilled": false,
+	  "title": "Wijzigen"
+	}
+  ]
+}

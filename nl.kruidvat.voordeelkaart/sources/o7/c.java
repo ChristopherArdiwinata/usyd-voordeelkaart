@@ -1,0 +1,23 @@
+package o7;
+
+import android.os.Build;
+import android.view.accessibility.AccessibilityManager;
+
+/* JADX INFO: compiled from: AccessibilityManagerCompat.java */
+/* JADX INFO: loaded from: classes.dex */
+public final class c {
+
+    /* JADX INFO: compiled from: AccessibilityManagerCompat.java */
+    static class a {
+        static boolean a(AccessibilityManager accessibilityManager) {
+            return accessibilityManager.isRequestFromAccessibilityTool();
+        }
+    }
+
+    public static boolean a(AccessibilityManager accessibilityManager) {
+        if (Build.VERSION.SDK_INT >= 34) {
+            return a.a(accessibilityManager);
+        }
+        return true;
+    }
+}

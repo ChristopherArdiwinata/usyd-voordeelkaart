@@ -1,0 +1,17 @@
+package com.google.android.gms.common;
+
+import android.content.Intent;
+import androidx.annotation.NonNull;
+
+/* JADX INFO: compiled from: com.google.android.gms:play-services-basement@@18.9.0 */
+/* JADX INFO: loaded from: classes4.dex */
+public class UserRecoverableException extends Exception {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    private final Intent f15033a;
+
+    public UserRecoverableException(@NonNull String str, @NonNull Intent intent) {
+        super(str);
+        this.f15033a = intent;
+    }
+}

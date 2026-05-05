@@ -1,0 +1,131 @@
+package vj;
+
+import android.os.Parcel;
+import android.os.Parcelable;
+import com.adyen.checkout.components.core.Amount;
+import com.adyen.checkout.core.Environment;
+import com.adyen.threeds2.R;
+import df.AnalyticsConfiguration;
+import ef.j;
+import ef.m;
+import java.util.Locale;
+import kotlin.Metadata;
+import kotlin.jvm.internal.s;
+
+/* JADX INFO: compiled from: PayToConfiguration.kt */
+/* JADX INFO: loaded from: classes3.dex */
+@Metadata(d1 = {"\u0000P\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u001d\b\u0007\u0018\u00002\u00020\u00012\u00020\u0002BG\u0012\b\u0010\u0004\u001a\u0004\u0018\u00010\u0003\u0012\u0006\u0010\u0006\u001a\u00020\u0005\u0012\u0006\u0010\b\u001a\u00020\u0007\u0012\b\u0010\n\u001a\u0004\u0018\u00010\t\u0012\b\u0010\f\u001a\u0004\u0018\u00010\u000b\u0012\b\u0010\u000e\u001a\u0004\u0018\u00010\r\u0012\u0006\u0010\u0010\u001a\u00020\u000f¢\u0006\u0004\b\u0011\u0010\u0012J\u0010\u0010\u0014\u001a\u00020\u0013HÖ\u0001¢\u0006\u0004\b\u0014\u0010\u0015J \u0010\u001a\u001a\u00020\u00192\u0006\u0010\u0017\u001a\u00020\u00162\u0006\u0010\u0018\u001a\u00020\u0013HÖ\u0001¢\u0006\u0004\b\u001a\u0010\u001bR\u001c\u0010\u0004\u001a\u0004\u0018\u00010\u00038\u0016X\u0096\u0004¢\u0006\f\n\u0004\b\u001c\u0010\u001d\u001a\u0004\b\u001e\u0010\u001fR\u001a\u0010\u0006\u001a\u00020\u00058\u0016X\u0096\u0004¢\u0006\f\n\u0004\b \u0010!\u001a\u0004\b\"\u0010#R\u001a\u0010\b\u001a\u00020\u00078\u0016X\u0096\u0004¢\u0006\f\n\u0004\b$\u0010%\u001a\u0004\b&\u0010'R\u001c\u0010\n\u001a\u0004\u0018\u00010\t8\u0016X\u0096\u0004¢\u0006\f\n\u0004\b\"\u0010(\u001a\u0004\b)\u0010*R\u001c\u0010\f\u001a\u0004\u0018\u00010\u000b8\u0016X\u0096\u0004¢\u0006\f\n\u0004\b+\u0010,\u001a\u0004\b-\u0010.R\u001c\u0010\u000e\u001a\u0004\u0018\u00010\r8\u0016X\u0096\u0004¢\u0006\f\n\u0004\b/\u00100\u001a\u0004\b\u001c\u00101R\u001a\u0010\u0010\u001a\u00020\u000f8\u0000X\u0080\u0004¢\u0006\f\n\u0004\b2\u00103\u001a\u0004\b4\u00105¨\u00066"}, d2 = {"Lvj/c;", "Lef/m;", "Lef/j;", "Ljava/util/Locale;", "shopperLocale", "Lcom/adyen/checkout/core/Environment;", "environment", "", "clientKey", "Ldf/g;", "analyticsConfiguration", "Lcom/adyen/checkout/components/core/Amount;", "amount", "", "isSubmitButtonVisible", "Lad/b;", "genericActionConfiguration", "<init>", "(Ljava/util/Locale;Lcom/adyen/checkout/core/Environment;Ljava/lang/String;Ldf/g;Lcom/adyen/checkout/components/core/Amount;Ljava/lang/Boolean;Lad/b;)V", "", "describeContents", "()I", "Landroid/os/Parcel;", "parcel", "flags", "Ll30/j0;", "writeToParcel", "(Landroid/os/Parcel;I)V", "a", "Ljava/util/Locale;", "getShopperLocale", "()Ljava/util/Locale;", "b", "Lcom/adyen/checkout/core/Environment;", "d", "()Lcom/adyen/checkout/core/Environment;", "c", "Ljava/lang/String;", "h", "()Ljava/lang/String;", "Ldf/g;", "getAnalyticsConfiguration", "()Ldf/g;", "e", "Lcom/adyen/checkout/components/core/Amount;", "getAmount", "()Lcom/adyen/checkout/components/core/Amount;", "f", "Ljava/lang/Boolean;", "()Ljava/lang/Boolean;", "g", "Lad/b;", "getGenericActionConfiguration$payto_release", "()Lad/b;", "payto_release"}, k = 1, mv = {1, 9, 0}, xi = R.styleable.AppCompatTheme_checkboxStyle)
+@l30.e
+public final class c implements m, j {
+    public static final Parcelable.Creator<c> CREATOR = new a();
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name and from kotlin metadata */
+    private final Locale shopperLocale;
+
+    /* JADX INFO: renamed from: b, reason: collision with root package name and from kotlin metadata */
+    private final Environment environment;
+
+    /* JADX INFO: renamed from: c, reason: collision with root package name and from kotlin metadata */
+    private final String clientKey;
+
+    /* JADX INFO: renamed from: d, reason: collision with root package name and from kotlin metadata */
+    private final AnalyticsConfiguration analyticsConfiguration;
+
+    /* JADX INFO: renamed from: e, reason: collision with root package name and from kotlin metadata */
+    private final Amount amount;
+
+    /* JADX INFO: renamed from: f, reason: collision with root package name and from kotlin metadata */
+    private final Boolean isSubmitButtonVisible;
+
+    /* JADX INFO: renamed from: g, reason: collision with root package name and from kotlin metadata */
+    private final ad.b genericActionConfiguration;
+
+    /* JADX INFO: compiled from: PayToConfiguration.kt */
+    @Metadata(k = 3, mv = {1, 9, 0}, xi = R.styleable.AppCompatTheme_checkboxStyle)
+    public static final class a implements Parcelable.Creator<c> {
+        @Override // android.os.Parcelable.Creator
+        /* JADX INFO: renamed from: a, reason: merged with bridge method [inline-methods] */
+        public final c createFromParcel(Parcel parcel) {
+            Boolean boolValueOf;
+            s.i(parcel, "parcel");
+            Locale locale = (Locale) parcel.readSerializable();
+            Environment environment = (Environment) parcel.readParcelable(c.class.getClassLoader());
+            String string = parcel.readString();
+            AnalyticsConfiguration analyticsConfiguration = (AnalyticsConfiguration) parcel.readParcelable(c.class.getClassLoader());
+            Amount amount = (Amount) parcel.readParcelable(c.class.getClassLoader());
+            if (parcel.readInt() == 0) {
+                boolValueOf = null;
+            } else {
+                boolValueOf = Boolean.valueOf(parcel.readInt() != 0);
+            }
+            return new c(locale, environment, string, analyticsConfiguration, amount, boolValueOf, (ad.b) parcel.readParcelable(c.class.getClassLoader()));
+        }
+
+        @Override // android.os.Parcelable.Creator
+        /* JADX INFO: renamed from: b, reason: merged with bridge method [inline-methods] */
+        public final c[] newArray(int i11) {
+            return new c[i11];
+        }
+    }
+
+    public c(Locale locale, Environment environment, String clientKey, AnalyticsConfiguration analyticsConfiguration, Amount amount, Boolean bool, ad.b genericActionConfiguration) {
+        s.i(environment, "environment");
+        s.i(clientKey, "clientKey");
+        s.i(genericActionConfiguration, "genericActionConfiguration");
+        this.shopperLocale = locale;
+        this.environment = environment;
+        this.clientKey = clientKey;
+        this.analyticsConfiguration = analyticsConfiguration;
+        this.amount = amount;
+        this.isSubmitButtonVisible = bool;
+        this.genericActionConfiguration = genericActionConfiguration;
+    }
+
+    @Override // ef.j
+    /* JADX INFO: renamed from: a, reason: from getter */
+    public Boolean getIsSubmitButtonVisible() {
+        return this.isSubmitButtonVisible;
+    }
+
+    @Override // ef.m
+    /* JADX INFO: renamed from: d, reason: from getter */
+    public Environment getEnvironment() {
+        return this.environment;
+    }
+
+    @Override // android.os.Parcelable
+    public int describeContents() {
+        return 0;
+    }
+
+    @Override // ef.m
+    /* JADX INFO: renamed from: h, reason: from getter */
+    public String getClientKey() {
+        return this.clientKey;
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    /* JADX WARN: Type inference failed for: r0v10 */
+    /* JADX WARN: Type inference failed for: r0v11 */
+    /* JADX WARN: Type inference failed for: r0v8, types: [int] */
+    /* JADX WARN: Type inference failed for: r3v0, types: [android.os.Parcel, java.lang.Object] */
+    @Override // android.os.Parcelable
+    public void writeToParcel(Parcel parcel, int flags) {
+        ?? BooleanValue;
+        s.i(parcel, "out");
+        parcel.writeSerializable(this.shopperLocale);
+        parcel.writeParcelable(this.environment, flags);
+        parcel.writeString(this.clientKey);
+        parcel.writeParcelable(this.analyticsConfiguration, flags);
+        parcel.writeParcelable(this.amount, flags);
+        Boolean bool = this.isSubmitButtonVisible;
+        if (bool == null) {
+            BooleanValue = 0;
+        } else {
+            parcel.writeInt(1);
+            BooleanValue = bool.booleanValue();
+        }
+        parcel.writeInt(BooleanValue);
+        parcel.writeParcelable(this.genericActionConfiguration, flags);
+    }
+}
